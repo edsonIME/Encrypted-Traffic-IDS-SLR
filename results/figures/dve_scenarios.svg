@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="309" viewBox="0 0 840 309" role="img">
+<title>DVE sensitivity scenarios</title>
+<desc>Unweighted mean of study-level scores; scenarios are not validity bounds.; As coded: 34.1%; Omit not reported: 51.8%; Impute not reported as met: 69.2%; Impute NR and partial as met: 94.0%</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="25" y="32" font-family="sans-serif" font-size="23" font-weight="bold" fill="#172a45">DVE sensitivity scenarios</text>
+<text x="25" y="57" font-family="sans-serif" font-size="13" fill="#475569">Unweighted mean of study-level scores; scenarios are not validity bounds.</text>
+<text x="25" y="102" font-family="sans-serif" font-size="14" fill="#172a45">As coded</text>
+<rect x="275" y="82" width="470" height="28" fill="#e8edf2" rx="3"/>
+<rect x="275" y="82" width="160.27" height="28" fill="#315a80" rx="3"/>
+<text x="755" y="102" font-family="sans-serif" font-size="14" font-weight="bold" fill="#172a45">34.1%</text>
+<text x="25" y="148" font-family="sans-serif" font-size="14" fill="#172a45">Omit not reported</text>
+<rect x="275" y="128" width="470" height="28" fill="#e8edf2" rx="3"/>
+<rect x="275" y="128" width="243.46" height="28" fill="#315a80" rx="3"/>
+<text x="755" y="148" font-family="sans-serif" font-size="14" font-weight="bold" fill="#172a45">51.8%</text>
+<text x="25" y="194" font-family="sans-serif" font-size="14" fill="#172a45">Impute not reported as met</text>
+<rect x="275" y="174" width="470" height="28" fill="#e8edf2" rx="3"/>
+<rect x="275" y="174" width="325.24" height="28" fill="#315a80" rx="3"/>
+<text x="755" y="194" font-family="sans-serif" font-size="14" font-weight="bold" fill="#172a45">69.2%</text>
+<text x="25" y="240" font-family="sans-serif" font-size="14" fill="#172a45">Impute NR and partial as met</text>
+<rect x="275" y="220" width="470" height="28" fill="#e8edf2" rx="3"/>
+<rect x="275" y="220" width="441.80" height="28" fill="#315a80" rx="3"/>
+<text x="755" y="240" font-family="sans-serif" font-size="14" font-weight="bold" fill="#172a45">94%</text>
+</svg>

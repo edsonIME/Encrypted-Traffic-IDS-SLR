@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the associated manuscript."
+title: "Adversarial Robustness of Learning-Based Intrusion Detection and Security-Oriented Traffic Classification: A Systematic Review of Encrypted-Traffic Evidence and Experimental Validity (2021–2026)"
+authors:
+  - family-names: Souza
+    given-names: Edson Barbosa de
+  - family-names: Pellanda
+    given-names: Paulo César
+  - family-names: Salles
+    given-names: Ronaldo Moreira

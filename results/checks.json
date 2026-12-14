@@ -1,0 +1,1960 @@
+[
+  {
+    "check": "Study IDs",
+    "observed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78
+    ],
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78
+    ],
+    "pass": true
+  },
+  {
+    "check": "Unique report keys",
+    "observed": 107,
+    "expected": 107,
+    "pass": true
+  },
+  {
+    "check": "Report dispositions",
+    "observed": {
+      "included": 79,
+      "not_retrieved": 11,
+      "excluded_full_text": 17
+    },
+    "expected": {
+      "included": 79,
+      "not_retrieved": 11,
+      "excluded_full_text": 17
+    },
+    "pass": true
+  },
+  {
+    "check": "Exclusion codes",
+    "observed": {
+      "NR": 11,
+      "NI-IC1": 1,
+      "EC4": 13,
+      "NI-IC2": 3
+    },
+    "expected": {
+      "NR": 11,
+      "EC4": 13,
+      "NI-IC2": 3,
+      "NI-IC1": 1
+    },
+    "pass": true
+  },
+  {
+    "check": "Included study links",
+    "observed": {
+      "primary": 78,
+      "extension": 1
+    },
+    "expected": {
+      "primary": 78,
+      "extension": 1
+    },
+    "pass": true
+  },
+  {
+    "check": "Reported first-author full-text attribution",
+    "observed": 96,
+    "expected": 96,
+    "pass": true
+  },
+  {
+    "check": "Full-text attribution matches retrieval status",
+    "observed": true,
+    "expected": true,
+    "pass": true
+  },
+  {
+    "check": "Study-to-report citation links",
+    "observed": [
+      [
+        "1",
+        "fu2021realtime"
+      ],
+      [
+        "1",
+        "fu2023frequency"
+      ],
+      [
+        "10",
+        "zhan2022detecting"
+      ],
+      [
+        "11",
+        "adeke2023securing"
+      ],
+      [
+        "12",
+        "beechey2023evidential"
+      ],
+      [
+        "13",
+        "fu2023detecting"
+      ],
+      [
+        "14",
+        "karunanayake2023darknet"
+      ],
+      [
+        "15",
+        "liu2023amoeba"
+      ],
+      [
+        "16",
+        "rustnguyen2023darknet"
+      ],
+      [
+        "17",
+        "severi2023poisoning"
+      ],
+      [
+        "18",
+        "sun2023gpmt"
+      ],
+      [
+        "19",
+        "wang2023bars"
+      ],
+      [
+        "2",
+        "han2021evaluating"
+      ],
+      [
+        "20",
+        "ding2024universal"
+      ],
+      [
+        "21",
+        "seok2024adversarial"
+      ],
+      [
+        "22",
+        "wu2024poison"
+      ],
+      [
+        "23",
+        "yan2024fast"
+      ],
+      [
+        "24",
+        "alfawareh2025off"
+      ],
+      [
+        "25",
+        "ali2025neuromorphic"
+      ],
+      [
+        "26",
+        "ali2025next"
+      ],
+      [
+        "27",
+        "ariffin2025mitigating"
+      ],
+      [
+        "28",
+        "ariffin2025adversarial"
+      ],
+      [
+        "29",
+        "dai2025itd"
+      ],
+      [
+        "3",
+        "chernikova2022fence"
+      ],
+      [
+        "30",
+        "ding2025targeted"
+      ],
+      [
+        "31",
+        "fesl2025comprehensive"
+      ],
+      [
+        "32",
+        "fu2025flow"
+      ],
+      [
+        "33",
+        "gao2025wedjat"
+      ],
+      [
+        "34",
+        "huang2025quiccourier"
+      ],
+      [
+        "35",
+        "jin2025robustifying"
+      ],
+      [
+        "36",
+        "li2025effective"
+      ],
+      [
+        "37",
+        "liu2025enhanced"
+      ],
+      [
+        "38",
+        "lu2025adversarial"
+      ],
+      [
+        "39",
+        "mao2025exploring"
+      ],
+      [
+        "4",
+        "ding2022adversarial"
+      ],
+      [
+        "40",
+        "qing2025training"
+      ],
+      [
+        "41",
+        "rao2025steganographic"
+      ],
+      [
+        "42",
+        "senevirathna2025enhancing"
+      ],
+      [
+        "43",
+        "shen2025robust"
+      ],
+      [
+        "44",
+        "tawfeeq2025adversarial"
+      ],
+      [
+        "45",
+        "wang2025artemis"
+      ],
+      [
+        "46",
+        "xiao2025rbljan"
+      ],
+      [
+        "47",
+        "ye2025obfuscated"
+      ],
+      [
+        "48",
+        "zhao2025retrial"
+      ],
+      [
+        "49",
+        "zhao2025context"
+      ],
+      [
+        "5",
+        "li2022adversarial"
+      ],
+      [
+        "50",
+        "ali2026mirage"
+      ],
+      [
+        "51",
+        "ali2026e3"
+      ],
+      [
+        "52",
+        "baran2026capsule"
+      ],
+      [
+        "53",
+        "bilal2026nos"
+      ],
+      [
+        "54",
+        "cheng2026cybersecurity"
+      ],
+      [
+        "55",
+        "ding2026making"
+      ],
+      [
+        "56",
+        "guo2026trialign"
+      ],
+      [
+        "57",
+        "huang2026met"
+      ],
+      [
+        "58",
+        "jia2026mambatig"
+      ],
+      [
+        "59",
+        "jiao2026extended"
+      ],
+      [
+        "6",
+        "mohanty2022robust"
+      ],
+      [
+        "60",
+        "kavitha2026ztxplainaai"
+      ],
+      [
+        "61",
+        "kumar2026cognitive"
+      ],
+      [
+        "62",
+        "li2026mtdecipher"
+      ],
+      [
+        "63",
+        "liu2026hard"
+      ],
+      [
+        "64",
+        "liu2026mscnn"
+      ],
+      [
+        "65",
+        "moulya2026mfs"
+      ],
+      [
+        "66",
+        "ramanathan2026adversarial"
+      ],
+      [
+        "67",
+        "regisanne2026explainable"
+      ],
+      [
+        "68",
+        "saleem2026comprehensive"
+      ],
+      [
+        "69",
+        "sui2026sigma"
+      ],
+      [
+        "7",
+        "ning2022trojanflow"
+      ],
+      [
+        "70",
+        "tejaswi2026darknet"
+      ],
+      [
+        "71",
+        "wang2026when"
+      ],
+      [
+        "72",
+        "wang2026halo"
+      ],
+      [
+        "73",
+        "wang2026generating"
+      ],
+      [
+        "74",
+        "wu2026netguise"
+      ],
+      [
+        "75",
+        "xu2026packetpatch"
+      ],
+      [
+        "76",
+        "yuan2026restorable"
+      ],
+      [
+        "77",
+        "zhao2026unified"
+      ],
+      [
+        "78",
+        "zhou2026parallel"
+      ],
+      [
+        "8",
+        "salman2022mutated"
+      ],
+      [
+        "9",
+        "sharon2022tantra"
+      ]
+    ],
+    "expected": [
+      [
+        "1",
+        "fu2021realtime"
+      ],
+      [
+        "1",
+        "fu2023frequency"
+      ],
+      [
+        "10",
+        "zhan2022detecting"
+      ],
+      [
+        "11",
+        "adeke2023securing"
+      ],
+      [
+        "12",
+        "beechey2023evidential"
+      ],
+      [
+        "13",
+        "fu2023detecting"
+      ],
+      [
+        "14",
+        "karunanayake2023darknet"
+      ],
+      [
+        "15",
+        "liu2023amoeba"
+      ],
+      [
+        "16",
+        "rustnguyen2023darknet"
+      ],
+      [
+        "17",
+        "severi2023poisoning"
+      ],
+      [
+        "18",
+        "sun2023gpmt"
+      ],
+      [
+        "19",
+        "wang2023bars"
+      ],
+      [
+        "2",
+        "han2021evaluating"
+      ],
+      [
+        "20",
+        "ding2024universal"
+      ],
+      [
+        "21",
+        "seok2024adversarial"
+      ],
+      [
+        "22",
+        "wu2024poison"
+      ],
+      [
+        "23",
+        "yan2024fast"
+      ],
+      [
+        "24",
+        "alfawareh2025off"
+      ],
+      [
+        "25",
+        "ali2025neuromorphic"
+      ],
+      [
+        "26",
+        "ali2025next"
+      ],
+      [
+        "27",
+        "ariffin2025mitigating"
+      ],
+      [
+        "28",
+        "ariffin2025adversarial"
+      ],
+      [
+        "29",
+        "dai2025itd"
+      ],
+      [
+        "3",
+        "chernikova2022fence"
+      ],
+      [
+        "30",
+        "ding2025targeted"
+      ],
+      [
+        "31",
+        "fesl2025comprehensive"
+      ],
+      [
+        "32",
+        "fu2025flow"
+      ],
+      [
+        "33",
+        "gao2025wedjat"
+      ],
+      [
+        "34",
+        "huang2025quiccourier"
+      ],
+      [
+        "35",
+        "jin2025robustifying"
+      ],
+      [
+        "36",
+        "li2025effective"
+      ],
+      [
+        "37",
+        "liu2025enhanced"
+      ],
+      [
+        "38",
+        "lu2025adversarial"
+      ],
+      [
+        "39",
+        "mao2025exploring"
+      ],
+      [
+        "4",
+        "ding2022adversarial"
+      ],
+      [
+        "40",
+        "qing2025training"
+      ],
+      [
+        "41",
+        "rao2025steganographic"
+      ],
+      [
+        "42",
+        "senevirathna2025enhancing"
+      ],
+      [
+        "43",
+        "shen2025robust"
+      ],
+      [
+        "44",
+        "tawfeeq2025adversarial"
+      ],
+      [
+        "45",
+        "wang2025artemis"
+      ],
+      [
+        "46",
+        "xiao2025rbljan"
+      ],
+      [
+        "47",
+        "ye2025obfuscated"
+      ],
+      [
+        "48",
+        "zhao2025retrial"
+      ],
+      [
+        "49",
+        "zhao2025context"
+      ],
+      [
+        "5",
+        "li2022adversarial"
+      ],
+      [
+        "50",
+        "ali2026mirage"
+      ],
+      [
+        "51",
+        "ali2026e3"
+      ],
+      [
+        "52",
+        "baran2026capsule"
+      ],
+      [
+        "53",
+        "bilal2026nos"
+      ],
+      [
+        "54",
+        "cheng2026cybersecurity"
+      ],
+      [
+        "55",
+        "ding2026making"
+      ],
+      [
+        "56",
+        "guo2026trialign"
+      ],
+      [
+        "57",
+        "huang2026met"
+      ],
+      [
+        "58",
+        "jia2026mambatig"
+      ],
+      [
+        "59",
+        "jiao2026extended"
+      ],
+      [
+        "6",
+        "mohanty2022robust"
+      ],
+      [
+        "60",
+        "kavitha2026ztxplainaai"
+      ],
+      [
+        "61",
+        "kumar2026cognitive"
+      ],
+      [
+        "62",
+        "li2026mtdecipher"
+      ],
+      [
+        "63",
+        "liu2026hard"
+      ],
+      [
+        "64",
+        "liu2026mscnn"
+      ],
+      [
+        "65",
+        "moulya2026mfs"
+      ],
+      [
+        "66",
+        "ramanathan2026adversarial"
+      ],
+      [
+        "67",
+        "regisanne2026explainable"
+      ],
+      [
+        "68",
+        "saleem2026comprehensive"
+      ],
+      [
+        "69",
+        "sui2026sigma"
+      ],
+      [
+        "7",
+        "ning2022trojanflow"
+      ],
+      [
+        "70",
+        "tejaswi2026darknet"
+      ],
+      [
+        "71",
+        "wang2026when"
+      ],
+      [
+        "72",
+        "wang2026halo"
+      ],
+      [
+        "73",
+        "wang2026generating"
+      ],
+      [
+        "74",
+        "wu2026netguise"
+      ],
+      [
+        "75",
+        "xu2026packetpatch"
+      ],
+      [
+        "76",
+        "yuan2026restorable"
+      ],
+      [
+        "77",
+        "zhao2026unified"
+      ],
+      [
+        "78",
+        "zhou2026parallel"
+      ],
+      [
+        "8",
+        "salman2022mutated"
+      ],
+      [
+        "9",
+        "sharon2022tantra"
+      ]
+    ],
+    "pass": true
+  },
+  {
+    "check": "One primary report per study",
+    "observed": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "5",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "6",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "7",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "8",
+      "9"
+    ],
+    "expected": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "2",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "3",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "4",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "5",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57",
+      "58",
+      "59",
+      "6",
+      "60",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "7",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "8",
+      "9"
+    ],
+    "pass": true
+  },
+  {
+    "check": "Encryption evidence",
+    "observed": {
+      "D1p": 22,
+      "D2": 5,
+      "I": 13,
+      "D1": 38
+    },
+    "expected": {
+      "D1": 38,
+      "D1p": 22,
+      "D2": 5,
+      "I": 13
+    },
+    "pass": true
+  },
+  {
+    "check": "Task",
+    "observed": {
+      "MD": 42,
+      "TC": 19,
+      "CC": 4,
+      "MD+TC": 13
+    },
+    "expected": {
+      "MD": 42,
+      "TC": 19,
+      "MD+TC": 13,
+      "CC": 4
+    },
+    "pass": true
+  },
+  {
+    "check": "IC3 evidence",
+    "observed": {
+      "A": 60,
+      "Bf+r": 2,
+      "Br": 3,
+      "Bn": 3,
+      "Bf": 8,
+      "Bl": 1,
+      "Bc": 1
+    },
+    "expected": {
+      "A": 60,
+      "Bf": 8,
+      "Br": 3,
+      "Bf+r": 2,
+      "Bl": 1,
+      "Bc": 1,
+      "Bn": 3
+    },
+    "pass": true
+  },
+  {
+    "check": "Venue tier",
+    "observed": {
+      "A": 50,
+      "B": 24,
+      "C": 4
+    },
+    "expected": {
+      "A": 50,
+      "B": 24,
+      "C": 4
+    },
+    "pass": true
+  },
+  {
+    "check": "Source type, studies",
+    "observed": {
+      "P": 75,
+      "C": 1,
+      "A": 2
+    },
+    "expected": {
+      "P": 75,
+      "A": 2,
+      "C": 1
+    },
+    "pass": true
+  },
+  {
+    "check": "QA row sums",
+    "observed": 78,
+    "expected": 78,
+    "pass": true
+  },
+  {
+    "check": "DVE row sums and denominators",
+    "observed": 78,
+    "expected": 78,
+    "pass": true
+  },
+  {
+    "check": "EV1 status frequencies",
+    "observed": [
+      9,
+      46,
+      6,
+      0,
+      17,
+      0
+    ],
+    "expected": [
+      9,
+      46,
+      6,
+      0,
+      17,
+      0
+    ],
+    "pass": true
+  },
+  {
+    "check": "EV2 status frequencies",
+    "observed": [
+      9,
+      44,
+      2,
+      0,
+      23,
+      0
+    ],
+    "expected": [
+      9,
+      44,
+      2,
+      0,
+      23,
+      0
+    ],
+    "pass": true
+  },
+  {
+    "check": "EV3 status frequencies",
+    "observed": [
+      3,
+      30,
+      0,
+      0,
+      45,
+      0
+    ],
+    "expected": [
+      3,
+      30,
+      0,
+      0,
+      45,
+      0
+    ],
+    "pass": true
+  },
+  {
+    "check": "EV4 status frequencies",
+    "observed": [
+      4,
+      37,
+      0,
+      0,
+      35,
+      2
+    ],
+    "expected": [
+      4,
+      37,
+      0,
+      0,
+      35,
+      2
+    ],
+    "pass": true
+  },
+  {
+    "check": "EV5 status frequencies",
+    "observed": [
+      12,
+      43,
+      0,
+      20,
+      3,
+      0
+    ],
+    "expected": [
+      12,
+      43,
+      0,
+      20,
+      3,
+      0
+    ],
+    "pass": true
+  },
+  {
+    "check": "EV6 status frequencies",
+    "observed": [
+      6,
+      32,
+      0,
+      0,
+      40,
+      0
+    ],
+    "expected": [
+      6,
+      32,
+      0,
+      0,
+      40,
+      0
+    ],
+    "pass": true
+  },
+  {
+    "check": "Applicable EV pairs",
+    "observed": 466,
+    "expected": 466,
+    "pass": true
+  },
+  {
+    "check": "EV total by status",
+    "observed": {
+      "partial": 232,
+      "met": 43,
+      "not_reported": 163,
+      "single": 20,
+      "inadequate": 8
+    },
+    "expected": {
+      "met": 43,
+      "partial": 232,
+      "inadequate": 8,
+      "single": 20,
+      "not_reported": 163
+    },
+    "pass": true
+  },
+  {
+    "check": "DVE scenarios, percent",
+    "observed": {
+      "primary": 34.1,
+      "impute_nr": 69.2,
+      "impute_nr_partial": 94.0,
+      "omit_nr": 51.8
+    },
+    "expected": {
+      "primary": 34.1,
+      "impute_nr": 69.2,
+      "impute_nr_partial": 94.0,
+      "omit_nr": 51.8
+    },
+    "pass": true
+  },
+  {
+    "check": "Number of fully met criteria per study",
+    "observed": {
+      "1": 23,
+      "0": 45,
+      "2": 10
+    },
+    "expected": {
+      "0": 45,
+      "1": 23,
+      "2": 10
+    },
+    "pass": true
+  },
+  {
+    "check": "Strict set",
+    "observed": 26,
+    "expected": 26,
+    "pass": true
+  },
+  {
+    "check": "Strict set level A",
+    "observed": 19,
+    "expected": 19,
+    "pass": true
+  },
+  {
+    "check": "QA mean",
+    "observed": 2.76,
+    "expected": 2.76,
+    "pass": true
+  },
+  {
+    "check": "QA median",
+    "observed": 2.5,
+    "expected": 2.5,
+    "pass": true
+  },
+  {
+    "check": "Explicit borderline members",
+    "observed": 7,
+    "expected": 7,
+    "pass": true
+  },
+  {
+    "check": "Explicit DoH-family members",
+    "observed": 4,
+    "expected": 4,
+    "pass": true
+  },
+  {
+    "check": "Explicit identifier-input members",
+    "observed": 19,
+    "expected": 19,
+    "pass": true
+  },
+  {
+    "check": "Explicit raw-byte members",
+    "observed": 18,
+    "expected": 18,
+    "pass": true
+  },
+  {
+    "check": "Sensitivity all",
+    "observed": [
+      78,
+      60,
+      55,
+      9.2,
+      35.0
+    ],
+    "expected": [
+      78,
+      60,
+      55,
+      9.2,
+      35.0
+    ],
+    "pass": true
+  },
+  {
+    "check": "Sensitivity without_borderline",
+    "observed": [
+      71,
+      53,
+      51,
+      9.2,
+      33.4
+    ],
+    "expected": [
+      71,
+      53,
+      51,
+      9.2,
+      33.4
+    ],
+    "pass": true
+  },
+  {
+    "check": "Sensitivity without_doh_family",
+    "observed": [
+      74,
+      56,
+      51,
+      9.5,
+      32.6
+    ],
+    "expected": [
+      74,
+      56,
+      51,
+      9.5,
+      32.6
+    ],
+    "pass": true
+  },
+  {
+    "check": "Sensitivity without_both",
+    "observed": [
+      68,
+      50,
+      48,
+      9.3,
+      31.4
+    ],
+    "expected": [
+      68,
+      50,
+      48,
+      9.3,
+      31.4
+    ],
+    "pass": true
+  },
+  {
+    "check": "Sensitivity level_A",
+    "observed": [
+      60,
+      43,
+      43,
+      7.8,
+      34.8
+    ],
+    "expected": [
+      60,
+      43,
+      43,
+      7.8,
+      34.8
+    ],
+    "pass": true
+  },
+  {
+    "check": "Sensitivity level_B",
+    "observed": [
+      18,
+      17,
+      12,
+      14.0,
+      35.5
+    ],
+    "expected": [
+      18,
+      17,
+      12,
+      14.0,
+      35.5
+    ],
+    "pass": true
+  },
+  {
+    "check": "Sensitivity strict",
+    "observed": [
+      26,
+      26,
+      26,
+      9.1,
+      41.6
+    ],
+    "expected": [
+      26,
+      26,
+      26,
+      9.1,
+      41.6
+    ],
+    "pass": true
+  },
+  {
+    "check": "Sensitivity strict_A",
+    "observed": [
+      19,
+      19,
+      19,
+      8.0,
+      39.8
+    ],
+    "expected": [
+      19,
+      19,
+      19,
+      8.0,
+      39.8
+    ],
+    "pass": true
+  },
+  {
+    "check": "Sensitivity strict_B",
+    "observed": [
+      7,
+      7,
+      7,
+      12.2,
+      46.3
+    ],
+    "expected": [
+      7,
+      7,
+      7,
+      12.2,
+      46.3
+    ],
+    "pass": true
+  },
+  {
+    "check": "Encryption-task table detection counts",
+    "observed": [
+      26,
+      13,
+      4,
+      12
+    ],
+    "expected": [
+      26,
+      13,
+      4,
+      12
+    ],
+    "pass": true
+  },
+  {
+    "check": "Year totals",
+    "observed": {
+      "2021": 2,
+      "2022": 8,
+      "2023": 9,
+      "2024": 4,
+      "2025": 26,
+      "2026": 29
+    },
+    "expected": {
+      "2021": 2,
+      "2022": 8,
+      "2023": 9,
+      "2024": 4,
+      "2025": 26,
+      "2026": 29
+    },
+    "pass": true
+  },
+  {
+    "check": "Spearman DVE vs QA, scenarios",
+    "observed": {
+      "primary": 0.26,
+      "impute_nr": -0.11,
+      "impute_nr_partial": 0.29,
+      "omit_nr": 0.2
+    },
+    "expected": {
+      "primary": 0.26,
+      "impute_nr": -0.11,
+      "impute_nr_partial": 0.29,
+      "omit_nr": 0.2
+    },
+    "pass": true
+  },
+  {
+    "check": "Spearman DVE vs QA3",
+    "observed": 0.03,
+    "expected": 0.03,
+    "pass": true
+  },
+  {
+    "check": "Spearman DVE vs venue",
+    "observed": 0.05,
+    "expected": 0.05,
+    "pass": true
+  },
+  {
+    "check": "Reported reference-list match union",
+    "observed": 11,
+    "expected": 11,
+    "pass": true
+  },
+  {
+    "check": "PRISMA arithmetic from reported aggregates",
+    "observed": [
+      3763,
+      1271,
+      2492,
+      2416,
+      107
+    ],
+    "expected": [
+      3763,
+      1271,
+      2492,
+      2416,
+      107
+    ],
+    "pass": true
+  },
+  {
+    "check": "Hypergeometric intervals",
+    "observed": {
+      "confirmed_probable": [
+        26,
+        98
+      ],
+      "including_uncertain": [
+        38,
+        115
+      ],
+      "screening_upper": 22
+    },
+    "expected": {
+      "confirmed_probable": [
+        26,
+        98
+      ],
+      "including_uncertain": [
+        38,
+        115
+      ],
+      "screening_upper": 22
+    },
+    "pass": true
+  },
+  {
+    "check": "Stratification n",
+    "observed": [
+      78,
+      60,
+      38,
+      22,
+      5,
+      13,
+      55,
+      23,
+      39
+    ],
+    "expected": [
+      78,
+      60,
+      38,
+      22,
+      5,
+      13,
+      55,
+      23,
+      39
+    ],
+    "pass": true
+  },
+  {
+    "check": "Stratification artifact_link",
+    "observed": [
+      31,
+      21,
+      10,
+      11,
+      2,
+      8,
+      22,
+      9,
+      13
+    ],
+    "expected": [
+      31,
+      21,
+      10,
+      11,
+      2,
+      8,
+      22,
+      9,
+      13
+    ],
+    "pass": true
+  },
+  {
+    "check": "Stratification identifier_inputs",
+    "observed": [
+      19,
+      14,
+      9,
+      5,
+      1,
+      4,
+      15,
+      4,
+      10
+    ],
+    "expected": [
+      19,
+      14,
+      9,
+      5,
+      1,
+      4,
+      15,
+      4,
+      10
+    ],
+    "pass": true
+  },
+  {
+    "check": "Stratification raw_byte_inputs",
+    "observed": [
+      18,
+      18,
+      12,
+      6,
+      0,
+      0,
+      10,
+      8,
+      10
+    ],
+    "expected": [
+      18,
+      18,
+      12,
+      6,
+      0,
+      0,
+      10,
+      8,
+      10
+    ],
+    "pass": true
+  },
+  {
+    "check": "Stratification EV1_met",
+    "observed": [
+      9,
+      4,
+      3,
+      1,
+      1,
+      4,
+      7,
+      2,
+      3
+    ],
+    "expected": [
+      9,
+      4,
+      3,
+      1,
+      1,
+      4,
+      7,
+      2,
+      3
+    ],
+    "pass": true
+  },
+  {
+    "check": "Stratification EV2_met",
+    "observed": [
+      9,
+      8,
+      3,
+      5,
+      1,
+      0,
+      7,
+      2,
+      6
+    ],
+    "expected": [
+      9,
+      8,
+      3,
+      5,
+      1,
+      0,
+      7,
+      2,
+      6
+    ],
+    "pass": true
+  },
+  {
+    "check": "Stratification EV3_met",
+    "observed": [
+      3,
+      2,
+      1,
+      1,
+      0,
+      1,
+      3,
+      0,
+      2
+    ],
+    "expected": [
+      3,
+      2,
+      1,
+      1,
+      0,
+      1,
+      3,
+      0,
+      2
+    ],
+    "pass": true
+  },
+  {
+    "check": "Stratification EV4_met",
+    "observed": [
+      4,
+      2,
+      1,
+      1,
+      1,
+      1,
+      4,
+      0,
+      2
+    ],
+    "expected": [
+      4,
+      2,
+      1,
+      1,
+      1,
+      1,
+      4,
+      0,
+      2
+    ],
+    "pass": true
+  },
+  {
+    "check": "Stratification EV5_met",
+    "observed": [
+      12,
+      10,
+      6,
+      4,
+      1,
+      1,
+      10,
+      2,
+      8
+    ],
+    "expected": [
+      12,
+      10,
+      6,
+      4,
+      1,
+      1,
+      10,
+      2,
+      8
+    ],
+    "pass": true
+  },
+  {
+    "check": "Stratification EV6_met",
+    "observed": [
+      6,
+      4,
+      3,
+      1,
+      0,
+      2,
+      6,
+      0,
+      4
+    ],
+    "expected": [
+      6,
+      4,
+      3,
+      1,
+      0,
+      2,
+      6,
+      0,
+      4
+    ],
+    "pass": true
+  },
+  {
+    "check": "Stratification EV2_NR",
+    "observed": [
+      23,
+      16,
+      15,
+      1,
+      1,
+      6,
+      19,
+      4,
+      13
+    ],
+    "expected": [
+      23,
+      16,
+      15,
+      1,
+      1,
+      6,
+      19,
+      4,
+      13
+    ],
+    "pass": true
+  },
+  {
+    "check": "Stratification EV3_NR",
+    "observed": [
+      45,
+      32,
+      22,
+      10,
+      3,
+      10,
+      31,
+      14,
+      19
+    ],
+    "expected": [
+      45,
+      32,
+      22,
+      10,
+      3,
+      10,
+      31,
+      14,
+      19
+    ],
+    "pass": true
+  },
+  {
+    "check": "Stratification EV6_NR",
+    "observed": [
+      40,
+      31,
+      22,
+      9,
+      2,
+      7,
+      30,
+      10,
+      23
+    ],
+    "expected": [
+      40,
+      31,
+      22,
+      9,
+      2,
+      7,
+      30,
+      10,
+      23
+    ],
+    "pass": true
+  }
+]

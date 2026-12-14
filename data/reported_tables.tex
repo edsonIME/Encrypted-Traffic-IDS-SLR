@@ -1,0 +1,835 @@
+\begin{table*}[!t]
+\caption{Comparative Assessment of Previous Reviews: Methodological Coverage, Adversarial Traffic Realization, and Experimental Validity}
+\label{tab:related}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+
+\begin{tabularx}{\textwidth}{@{}L{3.4cm} Y L{1.7cm} r c c c c c c c c c c c c@{}}
+\toprule
+Review & Subject & Period covered & Studies & PR & SP & QA & TX & PC & EP & TM & TR & EV & RP & CR & Src. \\
+\midrule
+\multicolumn{16}{@{}l}{\emph{Systematic reviews of ML- and DL-based intrusion detection}} \\
+Sat{\i}lm{\i}{\c{s}} \emph{et al.}, 2024~\cite{satilmis2024systematic} & ML and DL host-based intrusion detection & 2020--2023 & 21 & $\circ$ & $\circ$ & $\circ$ & -- & -- & -- & -- & -- & $\circ$ & -- & \checkmark & a \\
+Ogab \emph{et al.}, 2025~\cite{ogab2025machine} & ML-based intrusion detection for the Internet of Drones & 2014--2024 & 62 & \checkmark & $\circ$ & \checkmark & -- & -- & -- & -- & -- & $\circ$ & -- & \checkmark & a \\
+Fern{\'a}ndez-Morales \emph{et al.}, 2026~\cite{fernandezmorales2026deep} & DL-based intrusion and anomaly detection in the IoT & Jan--Sep 2025 & 22 & \checkmark & $\circ$ & \checkmark & -- & -- & -- & -- & -- & $\circ$ & -- & $\circ$ & a \\
+\addlinespace
+\multicolumn{16}{@{}l}{\emph{Reviews of adversarial ML for intrusion detection}} \\
+Rosenberg \emph{et al.}, 2021~\cite{rosenberg2021adversarial} & Adversarial ML across the cyber security domain & n.r. & n.r. & -- & -- & $\circ$ & \checkmark & \checkmark & -- & \checkmark & $\circ$ & $\circ$ & -- & -- & a \\
+McCarthy \emph{et al.}, 2022~\cite{mccarthy2022functionality} & Functionality-preserving adversarial ML for intrusion detection & n.r. & 146 & \checkmark & $\circ$ & -- & \checkmark & \checkmark & -- & \checkmark & $\circ$ & $\circ$ & -- & $\circ$ & a \\
+Alotaibi and Rassam, 2023~\cite{alotaibi2023adversarial} & Adversarial attacks on intrusion detection and their defenses & n.r. & n.r. & -- & -- & -- & \checkmark & $\circ$ & -- & \checkmark & $\circ$ & $\circ$ & -- & \checkmark & a \\
+Vitorino \emph{et al.}, 2023~\cite{vitorino2023sok} & Realistic adversarial attacks and defenses for network intrusion detection & from 2017 & 98 & \checkmark & $\circ$ & -- & \checkmark & \checkmark & -- & \checkmark & $\circ$ & $\circ$ & -- & $\circ$ & a \\
+Winanto and Idris, 2026~\cite{winanto2026adversarial} & Adversarial robustness of DL-based intrusion detection & 2020--Mar 2026 & 216 & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & -- & \checkmark & $\circ$ & $\circ$ & \checkmark & \checkmark & a \\
+Alatawi, 2026~\cite{alatawi2026adversarial} & Adversarial evasion in ML-based network intrusion detection & 2018--Jun 2026 & 186 & \checkmark & $\circ$ & $\circ$ & \checkmark & \checkmark & -- & \checkmark & $\circ$ & $\circ$ & -- & \checkmark & a \\
+Espindola \emph{et al.}, 2026~\cite{espindola2026understanding} & Adversarial ML in network intrusion detection & 2022--early 2025 & 94 & \checkmark & $\circ$ & $\circ$ & \checkmark & \checkmark & -- & \checkmark & $\circ$ & $\circ$ & \checkmark & \checkmark & a \\
+Chlebicki, 2026~\cite{chlebicki2026adversarial} &
+Adversarial ML, attack realizability, and evaluation
+practice in network intrusion detection &
+2018--2026 & 25 &
+-- & $\circ$ & $\circ$ & \checkmark & \checkmark &
+-- & \checkmark & \checkmark & \checkmark &
+-- & $\circ$ & a \\
+Ennaji \emph{et al.}, 2025~\cite{ennaji2025adversarial} & Adversarial evasion of ML-based network IDS & 2017--2024 & n.r. & $\circ$ & $\circ$ & $\circ$ & \checkmark & \checkmark & -- & \checkmark & $\circ$ & $\circ$ & -- & \checkmark & a \\
+He \emph{et al.}, 2023~\cite{he2023adversarial} & Adversarial learning for DL-based network IDS & from 2015 & n.r. & -- & -- & $\circ$ & \checkmark & \checkmark & -- & \checkmark & $\circ$ & $\circ$ & -- & \checkmark & a \\
+\addlinespace
+\multicolumn{16}{@{}l}{\emph{Reviews of ML- and DL-based analysis of encrypted traffic}} \\
+Ji \emph{et al.}, 2024~\cite{ji2024artificial} & AI-based anomaly detection over encrypted traffic & 2019--Aug 2023 & 32 & \checkmark & $\circ$ & \checkmark & -- & -- & $\circ$ & -- & -- & $\circ$ & -- & -- & a \\
+Abraham \emph{et al.}, 2026~\cite{abraham2026deep} & DL-based intrusion detection in encrypted traffic & 2020--2025 & 50 & \checkmark & $\circ$ & \checkmark & -- & -- & $\circ$ & -- & -- & $\circ$ & -- & \checkmark & a \\
+Shen \emph{et al.}, 2023~\cite{shen2023machine} & ML-powered encrypted traffic analysis & 2007--2021 & 108 & -- & -- & -- & $\circ$ & \checkmark & $\circ$ & $\circ$ & $\circ$ & $\circ$ & -- & \checkmark & a \\
+\midrule
+This review & Adversarial attacks and defenses for learned detectors of encrypted traffic & 2021--2026 & 78 & \checkmark & $\circ$ & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark & -- \\
+\bottomrule
+\multicolumn{16}{@{}p{\textwidth}@{}}{\scriptsize PR: PRISMA or Kitchenham protocol. SP: search protocol that can be audited (strings, sources, search execution dates, and counts per source). QA: quality assessment of the primary studies. TX: taxonomy of adversarial attacks and defenses. PC: perturbation constraints. EP: comparison across encrypted protocols. TM: analysis of threat models. TR: systematic assessment of adversarial traffic realization, distinguishing representation-level perturbations, offline packet generation, and network execution or replay. EV: structured assessment of experimental validity, including controls supporting the credibility of robustness claims. RP: public replication package. CR: explicit comparison with earlier reviews. \checkmark: addressed; $\circ$: partly addressed; --: not found in the examined full text; ?: could not be determined from the examined full text. Src., source read: a, full text. n.r.: not reported. SP of this review is partly addressed because the exact historical queries for all database interfaces are unavailable. RP: the computational replication package is publicly available (Section~\ref{sec:package}). Three further surveys known only from their abstracts and three additional contextual reviews are not coded. Ennaji \emph{et al.} report 80 papers after full-text review, before the final eligibility stage; a final count was not identified.  For Ji \emph{et al.}, the abstract reports 30 studies, whereas the main text and flow diagram report 32. For McCarthy \emph{et al.}, the abstract and methods report different search cutoffs (January 2022 and September 2021, respectively). Winanto and Idris report 216 original primary-study identifiers corresponding to 215 unique studies after deduplication.}
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[!t]
+\caption{What Four Families of Encrypted Protocols Leave Visible to a Monitor on the Path and Which Transformations of Size and Timing They Offer to an Endpoint That Holds the Session Keys}
+\label{tab:surface}
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}L{3.0cm} Y Y@{}}
+\toprule
+Protocol family & Visible to a monitor on the path & Transformations available to the sender \\
+\midrule
+TLS~1.3 over TCP~\cite{rescorla2018tls} & IP and TCP headers; the ClientHello, with the server name unless Encrypted Client Hello (ECH) hides it, and the ServerHello; record lengths, directions, and timing. Every handshake message after the ServerHello is encrypted, the certificate included, which TLS~1.2 sent in cleartext. & Padding of any record with zeros inside its TLSInnerPlaintext, which may not exceed $2^{14}+1$ bytes with its content-type byte, so that content and padding together stay within $2^{14}$ bytes; choice of record boundaries; timing of writes. \\
+\addlinespace
+HTTPS: HTTP/1.1 or HTTP/2 over TLS~\cite{thomson2022http2} & What TLS shows, with the application protocols offered by the client. Under HTTP/2, concurrent requests are multiplexed on one connection, so that message boundaries are not delimited on the wire. & Padding of DATA and HEADERS frames and interleaving of streams (HTTP/2 only); cover requests. \\
+\addlinespace
+DNS over HTTPS~\cite{hoffman2018doh,mayrhofer2018padding} & An HTTPS connection to a resolver; sizes and timing of short exchanges of queries and responses. Names and record types are encrypted. & EDNS(0) padding of queries and responses to block lengths; HTTP/2 frame padding; timing and batching of queries. \\
+\addlinespace
+QUIC, carrying HTTP/3 or another application~\cite{iyengar2021quic,bishop2022http3} & IP and UDP headers; datagram sizes, directions, and timing; the version and the connection identifiers of long headers; the Initial packets, whose keys any observer can derive, so that the ClientHello that they carry is readable, with the server name unless ECH hides it. There are no TCP flags, sequence numbers, or acknowledgments to observe: packet numbers and frames are protected, those of the Initial packets only with the keys that any observer can derive. & PADDING frames; packetization of frames and streams into datagrams, subject to a minimum of 1200 bytes for the datagrams that carry a client's Initial packets; connection migration, which changes the addresses of a connection. \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[!t]
+\caption{Studies of Classes D1 and D2 That the Search of Record Does Not Return: Groups of S3 Matched in the OpenAlex Record (Title, Abstract, Keywords) and Cause}
+\label{tab:recall}
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}L{3.3cm} c L{2.6cm} L{3.0cm} c c c Y@{}}
+\toprule
+Study & Class & Publisher-specific source in S3 & OpenAlex record & G1 & G2 & G3 & Cause \\
+\midrule
+Fu \emph{et al.}~\cite{fu2021realtime} & D1 & -- & conference paper, 2021 & \checkmark & -- & \checkmark & no encryption term (G2) in title, abstract or keywords \\
+Han \emph{et al.}~\cite{han2021evaluating} & D2 & IEEE Xplore & article, 2021 & \checkmark & -- & \checkmark & no encryption term (G2) in title, abstract or keywords \\
+Ning \emph{et al.}~\cite{ning2022trojanflow} & D1 & IEEE Xplore & conference paper, 2022 & \checkmark & -- & \checkmark & no encryption term (G2): the dataset name ISCXVPN2016 is one token \\
+Fu \emph{et al.}~\cite{fu2023detecting} & D1 & -- & conference paper, 2023 & \checkmark & \checkmark & -- & no term of G3: the abstract says 'evade', not 'evasion' \\
+Liu \emph{et al.}~\cite{liu2023amoeba} & D1 & -- & article, 2023 & -- & \checkmark & \checkmark & no term of G1: the abstract says 'flow classifiers' and 'censoring classifiers' \\
+Ding \emph{et al.}~\cite{ding2024universal} & D1 & ScienceDirect & article, 2024 & \checkmark & -- & \checkmark & no encryption term (G2) in title, abstract or keywords \\
+Ding \emph{et al.}~\cite{ding2025targeted} & D1 & ScienceDirect & article, 2025 & \checkmark & -- & \checkmark & no encryption term (G2) in title, abstract or keywords \\
+Jin and Apostolaki~\cite{jin2025robustifying} & D1 & -- & preprint, 2024 (only the arXiv version is indexed) & \checkmark & -- & \checkmark & no encryption term (G2); OpenAlex indexes only the 2024 preprint \\
+Zhao \emph{et al.}~\cite{zhao2025context} & D1 & -- & conference paper, 2025 & \checkmark & \checkmark & -- & no term of G3: the record speaks of robustness and flow manipulation, not of an attack or evasion (identified through the sensitivity search) \\
+Guo \emph{et al.}~\cite{guo2026trialign} & D1 & SpringerLink & article, 2026 & \checkmark & -- & \checkmark & no encryption term (G2); SpringerLink restricts G2 to the title \\
+Yuan \emph{et al.}~\cite{yuan2026restorable} & D1 & SpringerLink & article, 2026 & \checkmark & -- & \checkmark & no encryption term (G2); SpringerLink restricts G2 to the title \\
+\bottomrule
+\multicolumn{8}{@{}p{\textwidth}@{}}{\scriptsize Groups tested in OpenAlex with the study's identifier as a filter (10 December 2026). Scopus returned none of these studies; its records were not inspected. The probe on \emph{evade} retrieves the study whose abstract uses that word, Fu \emph{et al.}~\cite{fu2023detecting}; the probe with the added terms (Section~\ref{sec:search}) retrieves Zhao \emph{et al.}~\cite{zhao2025context}. A dash in the publisher-specific source column indicates that no corresponding publisher-specific source was searched in S3.}
+\end{tabularx}
+\end{table*}
+
+\begin{table}[!t]
+\caption{Sensitivity Probes of S3: Records Excluded by the Adversarial-Term Rule Under a Probe-Adapted Rule, and Recovery by Added Term}
+\label{tab:probe}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}Y r r r l@{}}
+\toprule
+\multicolumn{5}{@{}l}{\emph{(a) Strata of the probe records}}\\
+Stratum & Pop. & Read & Flag. & 95\% lim. \\
+\midrule
+Open under the rules of S3 (initial assessment) & 235 & 235 & 5 & census \\
+Excluded by the adversarial-term rule, with \emph{robust} near \emph{attack} (initial assessment) & 72 & 72 & 0 & census \\
+Excluded by that rule, open under the adapted rule (rest) & 262 & 262 & 3 & census \\
+Excluded by that rule, no indication of encryption (rest) & 297 & 26 & 0 & 37 \\
+Excluded by that rule, venue outside IC1 (rest) & 186 & 18 & 0 & 32 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{(b) Added terms (records new to S3)}}\\
+\end{tabularx}
+\begin{tabularx}{\columnwidth}{@{}Y r r r r r@{}}
+Term & Carry it & Open & Excl. by rule & Reopened & Found \\
+\midrule
+robust/robustness & 1778 & 50 & 795 & 275 & 3 \\
+morphing & 11 & 1 & 0 & 0 & 0 \\
+shaping & 109 & 6 & 30 & 12 & 0 \\
+perturbation & 71 & 14 & 0 & 0 & 2 \\
+mimicry/mimic & 49 & 6 & 0 & 0 & 0 \\
+evade & 63 & 14 & 0 & 0 & 2 \\
+\bottomrule
+\multicolumn{6}{@{}p{\columnwidth}@{}}{\scriptsize Panel (a) partitions the records of the probes that are not in S3. Flag.: records sent to full text (candidates and uncertain records of the reading); the first row gave the five reports V15--V19 and the third, read whole (the initial sample and subsequent census of the remaining 182 records), gave three: two reports sought (V20, V21) and one republication of N20 excluded by a stated rule. 95\% lim.: for a sample drawn without replacement, the upper end of the exact two-sided 95\% hypergeometric interval (2.5\% in the upper tail) of such records in the stratum; for a census, the observed count. Rest: not assessed during the initial sensitivity screening; the samples of the last two sets were drawn from all their records, and a sampled record assessed during the initial sensitivity screening counts in the second row. Open: left open by the rules of S3; Excl.\ by rule: excluded by the adversarial-term rule; Reopened: open under the probe-adapted rule; Found: candidate and uncertain records identified during the initial sensitivity screening (10~December~2026), with the study already included that a term returned; the three records flagged by the subsequent census of the third stratum of panel~(a) are counted there, not here. A record can carry several terms.}
+\end{tabularx}
+\end{table}
+
+\begin{table*}[!t]
+\caption{Search of Record (String S3, 10 December 2026), Earlier Rounds, and Other Methods. The Publication Period Is Restricted to 2021--2026 Throughout}
+\label{tab:search}
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}l Y r r r@{}}
+\toprule
+Source & Fields searched and adaptation to the interface & Results reported & Records exported & Duplicates within the source \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Search of record, S3}}\\
+IEEE Xplore & Command Search; every term in ``All Metadata'' (title, abstract, index terms); two queries, one for each part of the second group, because the interface limits the number of terms & 842 + 85 & 925$^{a}$ & 46 \\
+ScienceDirect & Title, abstract, and keywords; 18 sub-queries of at most eight Boolean connectors, in which \texttt{traffic} alone stands for the traffic phrases of the first group & 232$^{b}$ & 232 & 70 \\
+SpringerLink & Full text for the first and third groups (the interface has no abstract or keyword field), restricted by title to the terms of the second group & 401 & 401 & 0 \\
+OpenAlex & Title, abstract, and keywords & 1,156 & 1,156 & 13 \\
+Scopus & \texttt{TITLE-ABS-KEY} for each group; publication years 2021--2026; export with abstracts & 1,049 & 1,049 & 49 \\
+
+\addlinespace
+All five sources & & & 3,763 & 178$^{c}$ \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Earlier rounds, 25 November 2026 (superseded by S3; counts per source, not to be added)}}\\
+Three databases & Pilot string S1: IEEE Xplore 41, ScienceDirect 196, SpringerLink 196 with a title restriction & -- & -- & -- \\
+Four sources & Amended string S2: IEEE Xplore 181, ScienceDirect 31 unique records in eight sub-queries, SpringerLink 195 with a title restriction, OpenAlex 294 & -- & -- & -- \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Other methods, 9 December 2026 (raw counts per strategy, not to be added)}}\\
+Crossref & Bibliographic search with 21 free-text queries (150 rows each, journal and proceedings articles); unique records kept by a title filter & 313$^{d}$ & -- & -- \\
+Reference lists & Backward citation searching in the reference lists of five reviews (835 references); records dated 2021 or later with adversarial and traffic terms & 42$^{d}$ & -- & -- \\
+OpenAlex & Forward citation searching: works that cite ten seed studies and match the encryption and adversarial groups of S2 & 37$^{d}$ & -- & -- \\
+Google Scholar & Six queries for venues whose papers carry no DOI (USENIX Security, NDSS) & not counted & -- & -- \\
+\bottomrule
+\multicolumn{5}{@{}p{\textwidth}@{}}{\scriptsize $^{a}$The export files hold 840 and 85 records. $^{b}$Sum of the rows of the 18 sub-queries, which overlap. $^{c}$A further 1,093 records duplicate a record of another source, so that 1,271 duplicates were removed in all and 2,492 records were screened. $^{d}$The strategies overlap with one another and with the databases; these counts were not de-duplicated.}
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[!t]
+\caption{Precedence Rule for IC3: Three Levels of Adversarial Evidence, the Included Studies at Each Level, and the Research Questions Each Level Informs}
+\label{tab:levels}
+\centering
+\scriptsize
+\begin{tabularx}{\textwidth}{@{}c Y r L{5.2cm}@{}}
+\toprule
+Level & Definition (a study takes the highest level that any of its experiments reaches) & Studies & Use in the synthesis \\
+\midrule
+A & Manipulation aimed at a learned detector: optimized against the target or a surrogate model; hand-crafted with the detector's features or decisions in view; or poisoning or a backdoor of its training. The detector is tested under it. & 60 & RQ1--RQ5; the effectiveness of attacks (RQ2) and of defenses against attacks (RQ3) is reported for level A \\
+B & Threat proxy: the report attributes the manipulation to an adversary, or calls it adversarial or obfuscation, but the manipulation is random, generic, or borrowed from another purpose (website-fingerprinting defenses, padding, noise, label flips, field tampering), and the detector is tested under it. & 18 & RQ1, RQ4, RQ5; under RQ2 and RQ3 reported apart, as robustness to a stand-in for the adversary, never pooled with level A \\
+C & No manipulation tested against the detector, or one that only emulates network conditions, drift, or label noise without an adversary, or obfuscated traffic that is only a class to be recognized. & 0 & none: excluded (EC4) \\
+\bottomrule
+\multicolumn{4}{@{}p{\textwidth}@{}}{\scriptsize The level is coded per study from the extracted descriptions of adversarial evaluations and threat models. The final study-level IC3 classifications are provided in the computational replication package. The anchors and borderline cases of Table~\ref{tab:borderline} are coded by the same rule: the anchor excluded under EC4 is at level C, and the anchor included and the seven borderline inclusions are at level B. Training and evaluation configurations identified among level-B studies: Bf, the detector is trained without the manipulation, or with generic noise or a generator of its own, and tested under it (8); Br, it is trained and tested on manipulated traffic, which measures adaptation to a known change of distribution (3); Bf+r, both are reported (2); Bl, random label errors in training (1); Bc, a conceptual assessment not independently validated (1); Bn, the training regime is not stated (3).}
+\end{tabularx}
+\end{table*}
+
+\begin{table}[!t]
+\caption{Eligibility Criteria and Audit Codes}
+\label{tab:criteria}
+\centering
+\footnotesize
+\begin{tabularx}{\columnwidth}{@{}l Y@{}}
+\toprule
+Code & Criterion \\
+\midrule
+IC1 & Original article published from 2021 to 2026 in a peer-reviewed journal or at one of eleven selected conferences \\
+IC2 & Empirical study that proposes, evaluates, or compares ML/DL models for intrusion or malicious-traffic detection, or for security-oriented traffic classification, (a)~on traffic stated to be encrypted or with encrypted traffic as the declared scope, or (b)~with inputs that remain available under encryption, on traffic whose encryption is not stated (as amended; branch~(b) is a contextual set) \\
+IC3 & Explicit evaluation of adversarial attacks or of adversarial defenses \\
+\midrule
+EC1 & Preprint without peer review \\
+EC2 & Short papers (fewer than six pages), posters, editorials, or demonstrations \\
+EC3 & Literature review, survey, or mapping study (used for citation searching only) \\
+EC4 & Exclusively deep packet inspection of unencrypted traffic, or no evaluation of adversarial robustness \\
+\midrule
+NI-IC1 & Venue is neither a journal nor one of the selected conferences, or the record is not an article \\
+NI-IC2 & Task is not detection or classification of network traffic for security purposes, or the record gives no indication of encrypted traffic \\
+REMOVED & Record withdrawn by the publisher \\
+NR & Report not retrieved \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table*}[!t]
+\caption{Manual Reassessment of Screening Exclusions: Population, Coverage, Decision Reversals, and Estimated Upper Limits by Stratum}
+\label{tab:secondlook}
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}Y r r r r l@{}}
+\toprule
+Stratum (basis of the initial exclusion) & Groups & Read & Coverage & Reversals & 95\% upper limit \\
+\midrule
+Contextual exclusions reassessed during the initial audit & 89 & 89 & 100\% & 0 & census \\
+Contextual exclusions not reassessed during the initial audit & 163 & 163 & 100\% & 14 & census \\
+Terminology: one criterion not satisfied & 780 & 780 & 100\% & 0 & census \\
+Terminology: traffic-related criterion and one or two additional criteria not satisfied & 416 & 60 & 14\% & 0 & 22 \\
+Title: review, survey or position paper & 121 & 121 & 100\% & 0 & census \\
+Title: website fingerprinting & 36 & 36 & 100\% & 0 & census \\
+Venue: topic-related criteria satisfied & 240 & 240 & 100\% & 0 & census \\
+Venue: no abstract in the exports & 207 & 207 & 100\% & 0 & census \\
+Metadata: preprint only (EC1) & 173 & 74 & 43\% & 0 & selected subset \\
+Metadata: front matter, editorial, erratum (EC2) & 113 & 113 & 100\% & 0 & census \\
+Metadata: not a journal or conference article (NI-IC1) & 59 & 59 & 100\% & 0 & census \\
+Metadata: review by type label (EC3) & 25 & 25 & 100\% & 0 & census \\
+Length: fewer than six pages & 5 & 5 & 100\% & 0 & census \\
+Records separated during the DOI-group audit & 3 & 3 & 100\% & 0 & census \\
+\midrule
+All exclusions before final reassessment & 2,430 & 1,975 & 81\% & 14 & \\
+\bottomrule
+\multicolumn{6}{@{}p{\textwidth}@{}}{\scriptsize Read: groups reassessed using their titles, abstracts, and keywords during the screening audits, or examined using their metadata (document-type labels and Crossref records of preprint versions).  A reversal denotes a screening decision changed to full-text assessment following reassessment (reports V01--V14); a disagreement resolved by a stated rule is a screening divergence, not a reversal (Section~\ref{sec:selection}). Census: every group read, and the count is observed. Sample: seeded simple random sample drawn without replacement; the limit is the upper end of the exact two-sided 95\% interval (hypergeometric, finite population; 2.5\% in the upper tail) of the number of groups in the stratum that the same procedure would reverse, an estimate under the audit procedure and not a guarantee of completeness; zero reversals in a sample do not show that no eligible group remains. Selected subset: the 74 preprints that pass the topic rules, not a sample; the other 99 fail those rules, and no inference is made about them. Venue strata: the reading serves the audit of IC1, whose exclusions stand. Exclusions of reports on full text are in Table~\ref{tab:excluded}.}
+\end{tabularx}
+\end{table*}
+
+\begin{table}[!t]
+\caption{Effect of IC1 on the Headline Counts: The Corpus and the Corpus With the Three Out-of-Scope Studies Found Eligible in the Venue Sample}
+\label{tab:venueimpact}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}Y r r r r r r@{}}
+\toprule
+Set & $n$ & D1 & TLS~1.3 att. & V2 & FS only & Function tested \\
+\midrule
+Corpus (IC1) & 78 & 60 & 3 & 15 & 33 & 4 \\
+With the three studies & 81 & 61--62 & 3--4 & 16 & 34 & 5 \\
+\bottomrule
+\multicolumn{7}{@{}p{\columnwidth}@{}}{\scriptsize The three studies (a feature-space attack of class D2; black-box evasion replayed in a live testbed with a test of function; an evasion of a scorer of TLS~1.3 sessions analysed only in outline) were read in full but are not in the corpus, because IC1 is applied to every report alike. Ranges: the class or the TLS~1.3 attack of one study is uncertain.}
+\end{tabularx}
+\end{table}
+
+\begin{table*}[!t]
+\caption{Borderline Inclusions Under IC3 and Two Anchors on Either Side of the Boundary: The Facts on Which Each Decision Rests and the Level of Table~\ref{tab:levels}}
+\label{tab:borderline}
+\centering
+\scriptsize
+\begin{tabularx}{\textwidth}{@{}L{2.3cm} L{1.6cm} c Y Y L{2.3cm} Y l@{}}
+\toprule
+Study & Role & Level & Intentional threat & Mechanism & Learned target & Effective test & Pages \\
+\midrule
+Xiao \emph{et al.}~\cite{xiao2025rbljan} & anchor: included & B & a learned traffic generator trains the detector adversarially; at test time random bytes are inserted in place of adversarial examples & bytes inserted between header and payload (feature space) & the DL classifier & detection under the insertion, with and without the defense & p.9 \\
+Wang \emph{et al.}~\cite{wang2025robust} & anchor: excluded (EC4) & C & none: the perturbations emulate network conditions & packet loss, bandwidth reduction and Gaussian noise & the classifier & robustness to network conditions only & p.8 \\
+Baran \emph{et al.}~\cite{baran2026capsule} & borderline: included & B & the report calls the noise adversarial feature distortion of the detector & noise in time and direction features (feature space) & the detector, trained with an adversarial regularizer and augmentation & detection under the noise & p.5 \\
+Ali and Chen~\cite{ali2026e3} & borderline: included & B & adaptive chaff injection and Byzantine clients are named as attacks on the detector & chaff traffic; poisoned updates of federated clients & the federated detector & results under chaff (Table 8) and Byzantine clients; the method calls the assessment conceptual & p.14, p.20, p.22 \\
+Dai \emph{et al.}~\cite{dai2025itd} & borderline: included & B & TTL tampering is the evasion users apply against tethering detection, not crafted against this model & TTL field of live traffic & the learned tethering detector & detection on live traffic with tampered TTL & p.4, p.12, p.18 \\
+Jiao \emph{et al.}~\cite{jiao2026extended} & borderline: included & B & padding is applied to test whether detection survives obfuscation & random padding and fixed-length packets (offline packets) & the detector, retrained on the transformed data & detection after retraining on the transformed traffic & p.10-11 \\
+Zhou \emph{et al.}~\cite{zhou2026parallel} & borderline: included & B & none named: random padding is an obfuscation stress test of the classifier & dummy bytes appended to test packets (0--50\%) & the classifier (side-channel 1D-ResNet) & accuracy under increasing padding & p.20-21 \\
+Tejaswi \emph{et al.}~\cite{tejaswi2026darknet} & borderline: included & B & obfuscation that reduces classification accuracy (the Tor user hides the service) & WTFPAD padding and obfuscation of Tor traffic (borrowed) & the classifiers (SVM, KNN, RF, AdaBoost) & accuracy on modified traffic & p.1, p.5 \\
+Zhao \emph{et al.}~\cite{zhao2025context} & borderline: included & B & an attacker who mixes mislabeled samples for data pollution & random label errors with probability p in training & the classifier (TrafficScope) & performance as the error probability grows & p.3, p.7 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[!t]
+\caption{Headline Figures for Subsets of the Corpus: Without the Borderline Inclusions, Without the Four Reports of One Author Group on DNS over HTTPS, by Level of IC3, and the Strict Set by Level}
+\label{tab:sens}
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}Y r r r r r r r r@{}}
+\toprule
+Set of studies & $n$ & D1 & Det. & V2 & FS only & Kn.\ n.s. & EV met & EV n.r. \\
+\midrule
+All included studies & 78 & 60 & 55 & 19.2 & 42.3 & 55.1 & 9.2 & 35.0 \\
+Without the seven borderline inclusions & 71 & 53 & 51 & 19.7 & 45.1 & 50.7 & 9.2 & 33.4 \\
+Without the four reports of one group on DNS over HTTPS & 74 & 56 & 51 & 18.9 & 41.9 & 54.1 & 9.5 & 32.6 \\
+Without both sets & 68 & 50 & 48 & 19.1 & 44.1 & 50.0 & 9.3 & 31.4 \\
+\midrule
+Level A only: manipulation aimed at a learned detector & 60 & 43 & 43 & 23.3 & 48.3 & 41.7 & 7.8 & 34.8 \\
+Level B only: stand-ins for the adversary & 18 & 17 & 12 & 5.6 & 22.2 & 100.0 & 14.0 & 35.5 \\
+Strict set: detection, encryption stated for all experimental traffic & 26 & 26 & 26 & 15.4 & 42.3 & 61.5 & 9.1 & 41.6 \\
+Strict set, level A only & 19 & 19 & 19 & 21.1 & 52.6 & 47.4 & 8.0 & 39.8 \\
+Strict set, level B only & 7 & 7 & 7 & 0.0 & 14.3 & 100.0 & 12.2 & 46.3 \\
+\bottomrule
+\multicolumn{9}{@{}p{\textwidth}@{}}{\scriptsize $n$: studies; D1: studies of class D1; Det.: detection or both tasks. V2: sending or replaying adversarial traffic; FS only: only feature vectors perturbed; Kn.\ n.s.: attacker's knowledge not stated (percent of studies). EV met, EV n.r.: study-criterion pairs met and not reported (percent of applicable pairs). Borderline inclusions: Table~\ref{tab:borderline}; levels: Table~\ref{tab:levels}. The strict set holds the studies with a detection task (MD or MD+TC) that state encryption for all their experimental traffic; its rows by level show where, in such a study, an attack aimed at a learned model (A) or a stand-in for one (B) was run on traffic stated to be encrypted. A value from a study that also classifies traffic is a result on intrusion detection only where its experiment is identified as one. Percentages of small sets are given for completeness and support no comparison. The four reports on DNS over HTTPS share their authors and are counted as separate studies because detector and data differ; one of them is also borderline.}
+\end{tabularx}
+\end{table*}
+
+\begin{table}[!t]
+\caption{Data Extraction Form}
+\label{tab:form}
+\centering
+\footnotesize
+\begin{tabularx}{\columnwidth}{@{}l Y@{}}
+\toprule
+Group & Fields \\
+\midrule
+Eligibility & decision; reason with page \\
+Scope & encrypted scope; protocols; task; input representation \\
+Threat model & attack stage; attacker knowledge; where the threat model is stated; perturbation space; validation level; constraints respected \\
+Experiment & datasets; preprocessing; architectures; attacks; defenses; hyperparameter reporting \\
+Results & performance on clean traffic; performance under attack; cost \\
+Artifacts & availability of code or data; link \\
+Other & main limitation stated; venue as printed; verbatim quotation \\
+\midrule
+Coded by the reviewer & task category; study role; main attack technique; defense families; protocol family; constraint classes \\
+\midrule
+Supplementary reading & evidence of encryption and its basis; visibility of the inputs; security purpose; mechanism of the attack; facts of the validity rubric (Section~\ref{sec:qa}) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table*}[!t]
+\caption{Appraisal Rubric: Reporting Quality, Documented Validity Evidence, and Venue Tier}
+\label{tab:rubric}
+\centering
+\scriptsize
+\begin{tabularx}{\textwidth}{@{}l L{3.0cm} Y Y Y@{}}
+\toprule
+ & Criterion & Met (1) & Partial (0.5) & No point (0) \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Reporting quality (QA1--QA4, sum 0--4)}} \\
+QA1 & Threat model & A dedicated statement covers attacker goal, knowledge, and capability & The statement omits one of the three elements, or the elements are given only informally & No statement \\
+QA2 & Data & A public, recognized dataset is used and preprocessing is described & Only one of the two holds & Neither holds \\
+QA3 & Breadth of the evaluation & Results on clean and on adversarial traffic are both reported, and more than one family of attacks or of defenses is evaluated & Only one of the two holds & Neither holds \\
+QA4 & Artifacts & A link to the study's own code or data is printed & Hyperparameters are reported, or availability is claimed without a link & None \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Documented validity evidence (EV1--EV6, status reported per criterion)}} \\
+EV1 & Separation of training and test data & Independent split documented: the test data of the headline evaluation come from another period, capture, host or site, or dataset than the training data (documented, not guaranteed) & A split or a cross-validation of the headline evaluation is described: random at the level of samples, predefined by a benchmark, or with its unit not stated & Inadequate when the text shows, explicitly or by construction from the stated procedure, that samples of the headline evaluation share flows, packets or copies with training samples; otherwise not reported. Overlap shown only for a secondary experiment, and experiments with different kinds of split, are flagged and do not change the status \\
+EV2 & Control of data leakage & Fitted steps are stated to use the training partition only, no resampling of unstated order is used, and at least one further full control is reported: identifiers removed or excluded by the input representation, duplicates removed, or a stated step that keeps the partitions apart & A control is reported without that statement; or the preprocessing described has no fitted step; or the order of a fitted step or of an oversampling relative to the split is ambiguous and another control is reported & Inadequate when the text states that a fitted step uses the whole dataset or that oversampling precedes the split, whatever other controls are reported; otherwise not reported \\
+EV3 & Audit of reliance on identifiers or artifacts & An experiment masks, removes, randomizes or replaces identifier or artifact-prone inputs and reports the detection with numbers; its result (no effect, dependence, mixed) is recorded separately and is not a guarantee of invariance & Such an experiment reported in words only; or an attribution or ablation analysis of what the detector relies on; or bias or shortcut-prone inputs named and addressed & Not reported (inadequate is reserved for evidence that ties a dependence to an undue artifact; no study is so coded) \\
+EV4 & Test of the function of the modified traffic & Function tested: after the modification the attack effect or the application outcome is observed by execution or replay; the result (preserved, mixed, failed) and the scope of the test are recorded separately & Validity of the traffic or preservation of its content is tested (V), or preservation is only claimed or argued (C) & Not reported; not applicable when the experiments that make the study eligible (levels A and B) manipulate only labels or model updates and modify no traffic; tests of network conditions alone do not make it applicable \\
+EV5 & Test of the detector outside its training environment & A detector trained in one environment (dataset, network, capture campaign) is tested in another without being retrained & Several datasets or environments evaluated separately; or one dataset reported across several networks or campaigns; or only the attack or the defense is transferred between environments; or the detector is transferred with adaptation & Single setting reported (one dataset or environment, no transfer); not reported when it cannot be told \\
+EV6 & Reporting of repetition, uncertainty and inference for the results under attack & The results under attack rest on stated repetitions with a measure of dispersion, or on a statistical test whose unit and procedure are specified (reporting only: the adequacy of the statistics is not assessed) & Repetitions without dispersion, dispersion without stated repetitions, a test without its unit, or repetition and dispersion only for the results without attack or for a secondary experiment & Not reported \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Venue tier (descriptor; enters no score)}} \\
+ & Venue & Tier A: venue named in IC1, IEEE or ACM Transactions, Journals, or Proceedings of the ACM, \emph{Computer Networks}, \emph{Computers \& Security}, \emph{Journal of Network and Computer Applications}, \emph{Information Fusion}, or one of the selected conferences & Tier B: other indexed peer-reviewed journal & Tier C: other \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table}[!t]
+\caption{Coded Characteristics of the 78 Included Studies}
+\label{tab:corpus}
+\centering
+\footnotesize
+\begin{tabularx}{\columnwidth}{@{}Y r@{}}
+\toprule
+Dimension and category & Studies \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{Evidence of encryption}} \\
+\quad D1, all: stated for all of the experimental traffic & 38 \\
+\quad D1, part: stated for a part of it & 22 \\
+\quad D2: declared scope only & 5 \\
+\quad I: not stated (contextual set) & 13 \\
+\addlinespace
+\multicolumn{2}{@{}l}{\emph{Inputs read by the detector}} \\
+\quad Metadata of packets and flows & 29 \\
+\quad Cleartext header or handshake fields & 29 \\
+\quad Raw bytes, stated to be encrypted & 3 \\
+\quad Raw bytes, encryption not specified & 12 \\
+\quad Differs between detectors or datasets (bytes for some) & 3 \\
+\quad Not stated & 2 \\
+\addlinespace
+\multicolumn{2}{@{}l}{\emph{Task}} \\
+\quad Intrusion or malicious-traffic detection & 42 \\
+\quad Security-oriented traffic classification & 19 \\
+\quad Both & 13 \\
+\quad Classification by a censor & 4 \\
+\addlinespace
+\multicolumn{2}{@{}l}{\emph{Study role}} \\
+\quad Attack & 28 \\
+\quad Defense or robust detector & 38 \\
+\quad Attack and defense & 12 \\
+\addlinespace
+\multicolumn{2}{@{}l}{\emph{Attack stage}} \\
+\quad Evasion (test time) & 64 \\
+\quad Backdoor & 5 \\
+\quad Poisoning & 3 \\
+\quad More than one stage & 6 \\
+\addlinespace
+\multicolumn{2}{@{}l}{\emph{Attacker knowledge}} \\
+\quad Black-box & 12 \\
+\quad White-box & 8 \\
+\quad Gray-box & 3 \\
+\quad More than one setting & 12 \\
+\quad Not stated & 43 \\
+\addlinespace
+\multicolumn{2}{@{}l}{\emph{Perturbation space}} \\
+\quad Feature space & 33 \\
+\quad Feature space, realized as packets & 7 \\
+\quad Problem space & 34 \\
+\quad Not stated & 4 \\
+\addlinespace
+\multicolumn{2}{@{}l}{\emph{Validation of adversarial traffic}} \\
+\quad V0, no packet realization & 34 \\
+\quad V1, offline packets & 21 \\
+\quad V2, live or replay & 15 \\
+\quad Not applicable or not stated & 8 \\
+\addlinespace
+\multicolumn{2}{@{}l}{\emph{Artifacts}} \\
+\quad Link to own code or data & 31 \\
+\quad Availability claimed, no link & 13 \\
+\quad None & 34 \\
+\addlinespace
+\multicolumn{2}{@{}l}{\emph{Hyperparameters}} \\
+\quad Fully reported & 10 \\
+\quad Partly reported & 61 \\
+\quad Not reported & 7 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!t]
+\caption{Evidence of Encryption Against Task, With the Validation Level of the Adversarial Traffic ($n = 78$)}
+\label{tab:evxtask}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\begin{tabularx}{\columnwidth}{@{}Y r r r r r r r r r@{}}
+\toprule
+ & \multicolumn{4}{c}{Detection} & \multicolumn{4}{c}{Classification} & \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Class & $n$ & V0 & V1 & V2 & $n$ & V0 & V1 & V2 & All \\
+\midrule
+D1, all & 26 & 11 & 6 & 4 & 12 & 7 & 3 & 1 & 38 \\
+D1, part & 13 & 1 & 5 & 5 & 9 & 5 & 2 & 2 & 22 \\
+D2 & 4 & 1 & 2 & 1 & 1 & 1 & 0 & 0 & 5 \\
+I & 12 & 7 & 3 & 2 & 1 & 1 & 0 & 0 & 13 \\
+\midrule
+All & 55 & 20 & 16 & 12 & 23 & 14 & 5 & 3 & 78 \\
+\bottomrule
+\multicolumn{10}{@{}p{\columnwidth}@{}}{\scriptsize Classes as in Table~\ref{tab:strata}; V0--V2 as in Section~\ref{sec:bg-validation}. The levels do not add up to $n$ for eight studies, which craft no adversarial traffic or do not state the level.}
+\end{tabularx}
+\end{table}
+
+\begin{table*}[!t]
+\caption{Evidence on TLS~1.3 and QUIC: Protocol Cited Outside the Experimental Traffic, Present in the Data, or Attacked}
+\label{tab:protoev}
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}l L{3.4cm} L{2.6cm} c Y@{}}
+\toprule
+Protocol & Study & Level & Model & Evidence (pages of the report) \\
+\midrule
+TLS~1.3 & Seok and Sohn~\cite{seok2024adversarial} & attacked & TC & word-substitution attack on a fine-tuned ET-BERT for TLS 1.3 application classification (p.9, p.13--14) \\
+TLS~1.3 & Wang \emph{et al.}~\cite{wang2026when} & attacked & MD & state-token perturbations evaluated on the real-world TLS 1.3 traffic of Datacon-2020 (p.2, p.11--12, Table 5), and protocol-violating samples added to fine-tuning (p.13) \\
+TLS~1.3 & Wang \emph{et al.}~\cite{wang2026halo} & attacked & TC & backdoor attacks on classifiers of the CSTNET-TLS1.3 dataset (Table 7, p.14) \\
+TLS~1.3 & Cheng~\cite{cheng2026cybersecurity} & present & -- & TLS 1.3 among the protocols of the private Real-Industry-2025 data (p.13); the perturbations are reported for the IIoT domain as a whole (p.25--27) \\
+TLS~1.3 & Huang \emph{et al.}~\cite{huang2026met} & present & -- & TLS 1.3 named for an application dataset; the FGSM and obfuscation tests are not tied to it (p.10) \\
+TLS~1.3 & Kumar \emph{et al.}~\cite{kumar2026cognitive} & present & -- & simulated encrypted traffic of TLS 1.2 and 1.3 (p.11); the mimicry test does not name the protocol version (p.14) \\
+TLS~1.3 & Zhou \emph{et al.}~\cite{zhou2026parallel} & present & -- & CSTNET-TLS1.3 classified (p.20); the padding test is reported for the test set without naming the dataset (p.20--21) \\
+TLS~1.3 & Ali and Chen~\cite{ali2025next} & cited & -- & named for DNS over TLS in a comparison of protocols (p.14), not for the experimental traffic \\
+TLS~1.3 & Qing \emph{et al.}~\cite{qing2025training} & cited & -- & named as an example of a difference between hosts (p.3), not for a dataset \\
+TLS~1.3 & Ali and Chen~\cite{ali2026mirage} & cited & -- & named for the traffic that the method is designed to consume and as a limit of the attacker (p.2, p.5), not for the two datasets \\
+TLS~1.3 & Ali and Chen~\cite{ali2026e3} & cited & -- & named for DNS over TLS in the description of the method (p.6), not for the datasets \\
+TLS~1.3 & Baran \emph{et al.}~\cite{baran2026capsule} & cited & -- & named for a simulated model of a forward-secret and post-quantum protocol in the error analysis (p.10), not for the two datasets \\
+QUIC & Huang \emph{et al.}~\cite{huang2025quiccourier} & attacked (demonstrated) & CC & covert channel that pads, inserts and replaces QUIC packets against a warden's classifiers, live (p.6, p.10--11) \\
+QUIC & Ali and Chen~\cite{ali2026e3} & attacked (claimed) & MD & chaff injection reported for DNS over QUIC in an assessment its authors call conceptual (p.13--15, Table 8 p.20) \\
+QUIC & Huang \emph{et al.}~\cite{huang2026met} & present & -- & QUIC named for the same application dataset, with no attack tied to it (p.10) \\
+QUIC & Guo \emph{et al.}~\cite{guo2026trialign} & cited & -- & named as only partly supported: timing perturbations only (p.6, p.32) \\
+QUIC & Kumar \emph{et al.}~\cite{kumar2026cognitive} & cited & -- & named in the introduction among current encryption technologies (p.1, p.4), not for the data \\
+QUIC & Wu \emph{et al.}~\cite{wu2026netguise} & cited & -- & named as out of scope: the method handles TCP flows only (p.25--26) \\
+\bottomrule
+\multicolumn{5}{@{}p{\textwidth}@{}}{\scriptsize No included study attacks a detector of HTTP/3 traffic. ``Present'': the protocol is in the data, but no adversarial experiment is tied to it. ``Cited'': named outside the experimental traffic; such studies are not coded for the protocol. Model: task of the model whose input the attack tied to the protocol targets (MD, detection of malicious traffic; TC, classification of traffic; CC, classification by a censor or a warden). The attack tied to TLS~1.3 in~\cite{seok2024adversarial}, a study that also detects malware, targets application classification; of the attacks tied to TLS~1.3 or QUIC, only that of~\cite{wang2026when} targets a detector at level~A.}
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[!t]
+\caption{Four Reports of One Author Group on DNS over HTTPS: Validation Level, Attacks, Criteria Met, and Inconsistencies Noted at Extraction}
+\label{tab:dohfamily}
+\centering
+\scriptsize
+\begin{tabularx}{\textwidth}{@{}L{2.6cm} L{2.6cm} l Y c Y@{}}
+\toprule
+Study & Venue & Validation & Attacks named & EV met & Inconsistency or limitation \\
+\midrule
+Ali and Chen~\cite{ali2025neuromorphic} & EURASIP J. Inf. Secur. & features-only & FGSM; PGD; Quantum Noise Injection (QNI) exploits; Black-box; and others & 0 & a table headed detection rate is read in the text as the success rate of the attack (p.8, p.12) \\
+Ali and Chen~\cite{ali2026mirage} & IEEE TNSM & live-or-replay & AI-generated subdomain flood (GAN-generated DNS queries); MIRAGE-DGA polymorphic mimicry; polymorphic slow-drip tunneling; topological tunneling (dnscat2); and others & 0 & two different headline figures for clean traffic (p.1, p.21); no separation of training and test data described \\
+Ali and Chen~\cite{ali2025next} & J. Netw. Comput. Appl. & features-only & FGSM; PGD; Evasive DoH tunneling; Mutation-based fuzzing; and others & 1 & figures differ between tables of the report \\
+Ali and Chen~\cite{ali2026e3} & Inf. Sci. & not stated & DNS Tunneling; Timing Side-Channel; QUIC Amplification; Padding Oracle; and others & 0 & robustness to poisoning, morphing and tunnelling assessed conceptually; how the chaff traffic was produced is not said \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table}[!t]
+\caption{Frame of Comparison: How the Manipulation Was Built, by the Level at Which Adversarial Traffic Was Validated}
+\label{tab:frame}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\columnwidth}{@{}Y r r r r r r r@{}}
+\toprule
+Construction of the manipulation & V0 & V1 & V2 & n.s. & n.a. & All & Defense \\
+\midrule
+A: optimized against a model (target or surrogate) & 22 & 5 & 10 & 0 & 0 & 37 & 26 \\
+A: hand-crafted with the detector's features in view & 3 & 5 & 4 & 2 & 0 & 14 & 11 \\
+A: poisoning or backdoor of the training & 5 & 3 & 0 & 0 & 1 & 9 & 8 \\
+B: threat proxy (random, generic, or borrowed manipulation) & 4 & 8 & 1 & 4 & 1 & 18 & 16 \\
+\bottomrule
+\multicolumn{8}{@{}p{\columnwidth}@{}}{\scriptsize V0: no adversarial packet realization; V1: packets produced offline; V2: sent or replayed; n.s.: not stated; n.a.: no adversarial traffic (poisoning of labels). Defense: studies of the row that evaluate a defense. Results are compared only within a cell, and then only under the conditions of Table~\ref{tab:panel}.}
+\end{tabularx}
+\end{table}
+
+\begin{table*}[!t]
+\caption{Encrypted Protocols Named for the Experimental Traffic of the Included Studies, by Study Role, Perturbation Space, and Validation at Level V2 (a Study May Name Several)}
+\label{tab:protocols}
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}L{4.4cm} r r r r r r r r Y@{}}
+\toprule
+Protocol family & $n$ & A & D & A+D & F & R & P & V2 & Studies \\
+\midrule
+TLS, version not stated & 19$^{a}$ & 3 & 15 & 1 & 5 & 1 & 12 & 4 & \cite{fu2021realtime,fu2023frequency,li2022adversarial,fu2023detecting,liu2023amoeba,yan2024fast,ariffin2025mitigating,ariffin2025adversarial,gao2025wedjat,liu2025enhanced,zhao2025retrial,zhao2025context,ali2026e3,baran2026capsule,bilal2026nos,guo2026trialign,kumar2026cognitive,wang2026when,wu2026netguise,zhao2026unified} \\
+TLS 1.3 & 7$^{a}$ & 2 & 5 & 0 & 3 & 0 & 3 & 0 & \cite{seok2024adversarial,cheng2026cybersecurity,huang2026met,kumar2026cognitive,wang2026when,wang2026halo,zhou2026parallel} \\
+HTTPS & 21$^{a}$ & 5 & 11 & 5 & 7 & 1 & 12 & 4 & \cite{fu2021realtime,fu2023frequency,zhan2022detecting,fu2023detecting,liu2023amoeba,ali2025neuromorphic,ali2025next,ariffin2025adversarial,dai2025itd,fesl2025comprehensive,li2025effective,liu2025enhanced,qing2025training,tawfeeq2025adversarial,zhao2025context,ali2026e3,jia2026mambatig,jiao2026extended,kavitha2026ztxplainaai,liu2026hard,moulya2026mfs,sui2026sigma} \\
+DNS over HTTPS & 13$^{a}$ & 1 & 10 & 2 & 5 & 0 & 7 & 2 & \cite{zhan2022detecting,wu2024poison,ali2025neuromorphic,ali2025next,gao2025wedjat,li2025effective,qing2025training,shen2025robust,ali2026mirage,ali2026e3,jiao2026extended,moulya2026mfs,zhao2026unified} \\
+QUIC or HTTP/3 & 3 & 1 & 2 & 0 & 1 & 0 & 2 & 1 & \cite{huang2025quiccourier,ali2026e3,huang2026met} \\
+VPN tunnels & 28$^{a}$ & 11 & 9 & 8 & 15 & 1 & 10 & 4 & \cite{ding2022adversarial,mohanty2022robust,ning2022trojanflow,rustnguyen2023darknet,ding2024universal,seok2024adversarial,ariffin2025mitigating,ariffin2025adversarial,ding2025targeted,fesl2025comprehensive,jin2025robustifying,liu2025enhanced,rao2025steganographic,tawfeeq2025adversarial,xiao2025rbljan,zhao2025context,baran2026capsule,cheng2026cybersecurity,huang2026met,kavitha2026ztxplainaai,ramanathan2026adversarial,regisanne2026explainable,sui2026sigma,wang2026halo,wu2026netguise,xu2026packetpatch,yuan2026restorable,zhou2026parallel} \\
+Tor & 11$^{a}$ & 5 & 3 & 3 & 6 & 1 & 3 & 1 & \cite{mohanty2022robust,karunanayake2023darknet,liu2023amoeba,rustnguyen2023darknet,huang2026met,ramanathan2026adversarial,regisanne2026explainable,saleem2026comprehensive,sui2026sigma,tejaswi2026darknet,xu2026packetpatch} \\
+Other secure application protocols & 11$^{a}$ & 1 & 6 & 4 & 6 & 0 & 4 & 1 & \cite{fu2021realtime,fu2023frequency,ding2022adversarial,fu2023detecting,ariffin2025adversarial,fesl2025comprehensive,tawfeeq2025adversarial,zhao2025context,baran2026capsule,jia2026mambatig,kavitha2026ztxplainaai,saleem2026comprehensive} \\
+\midrule
+TLS or HTTPS (first three rows) & 38$^{a}$ & 9 & 24 & 5 & 13 & 2 & 21 & 7 & -- \\
+VPN tunnels or Tor & 32$^{a}$ & 14 & 10 & 8 & 16 & 1 & 12 & 4 & -- \\
+\midrule
+No protocol named & 20 & 10 & 8 & 2 & 11 & 5 & 4 & 3 & \cite{han2021evaluating,chernikova2022fence,salman2022mutated,sharon2022tantra,adeke2023securing,beechey2023evidential,severi2023poisoning,sun2023gpmt,wang2023bars,alfawareh2025off,fu2025flow,lu2025adversarial,mao2025exploring,senevirathna2025enhancing,wang2025artemis,ye2025obfuscated,ding2026making,li2026mtdecipher,liu2026mscnn,wang2026generating} \\
+\bottomrule
+\multicolumn{10}{@{}p{\textwidth}@{}}{\scriptsize A: attack studies; D: defense studies; A+D: studies of both. F: feature space; R: feature space, realized as packets; P: problem space. V2: adversarial traffic sent or replayed. $^{a}$One study of this row does not state its perturbation space.}
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[!t]
+\caption{Conditions of Comparability by Protocol Family Named for the Traffic (a Study May Name Several): Task, Attacker Knowledge, Attack Stage, Validation, Defense, Kind of Measure Under Attack, Clean Baseline, and Cost}
+\label{tab:panel}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabularx}{\textwidth}{@{}Y r r r r r r r r r r r r r r r@{}}
+\toprule
+ & & & \multicolumn{4}{c}{Attacker knowledge} & \multicolumn{2}{c}{Stage} & & & \multicolumn{3}{c}{Measure under attack} & & \\
+\cmidrule(lr){4-7}\cmidrule(lr){8-9}\cmidrule(lr){12-14}
+Protocol family & $n$ & Det. & WB & BB & Other & N/S & Test & Train & V2 & Def. & S & P & S+P & Base. & Cost \\
+\midrule
+TLS, version not stated & 19 & 15 & 0 & 1 & 4 & 14 & 14 & 5 & 4 & 17 & 2 & 14 & 3 & 19 & 15 \\
+TLS 1.3 & 7 & 4 & 1 & 0 & 0 & 6 & 5 & 2 & 0 & 6 & 1 & 5 & 1 & 7 & 7 \\
+HTTPS & 21 & 16 & 2 & 3 & 3 & 13 & 16 & 5 & 4 & 18 & 3 & 14 & 4 & 20 & 14 \\
+DNS over HTTPS & 13 & 13 & 0 & 1 & 2 & 10 & 10 & 3 & 2 & 12 & 0 & 9 & 4 & 12 & 10 \\
+QUIC or HTTP/3 & 3 & 1 & 0 & 0 & 0 & 3 & 2 & 1 & 1 & 2 & 0 & 3 & 0 & 3 & 3 \\
+VPN tunnels & 28 & 13 & 6 & 3 & 4 & 15 & 19 & 9 & 4 & 22 & 7 & 14 & 7 & 28 & 18 \\
+Tor & 11 & 3 & 1 & 2 & 2 & 6 & 9 & 2 & 1 & 7 & 2 & 7 & 2 & 11 & 8 \\
+Other secure application protocols & 11 & 6 & 2 & 0 & 0 & 9 & 9 & 2 & 1 & 10 & 0 & 10 & 1 & 11 & 6 \\
+\midrule
+No protocol named & 20 & 18 & 2 & 6 & 6 & 6 & 19 & 1 & 3 & 15 & 3 & 9 & 8 & 19 & 12 \\
+\midrule
+All studies & 78 & 55 & 8 & 12 & 15 & 43 & 64 & 14 & 15 & 61 & 13 & 46 & 19 & 76 & 55 \\
+\bottomrule
+\multicolumn{16}{@{}p{\textwidth}@{}}{\scriptsize Det.: detection task. WB: white-box; BB: black-box; Other: gray-box or more than one setting; N/S: not stated. Test: evasion at test time only; Train: a training-time attack (poisoning or backdoor) alone or with evasion. V2: adversarial traffic sent or replayed. Def.: a defense is evaluated. S: the result under attack is a rate of attack success or of evasion; P: a performance measure of the detector; S+P: both (derived by pattern matching on the extracted result and checked by the reviewer; the definition of success and its denominator were not coded). Base.: a result on clean traffic is reported. Cost: a cost is reported, in the unit printed by the study.}
+\end{tabularx}
+\end{table*}
+
+\begin{table}[!t]
+\caption{Datasets Used by the Included Studies (a Study May Use Several)}
+\label{tab:datasets}
+\centering
+\footnotesize
+\begin{tabularx}{\columnwidth}{@{}L{3.1cm} r Y@{}}
+\toprule
+Dataset & $n$ & Studies \\
+\midrule
+ISCXVPN2016 & 20 & \cite{ding2022adversarial,ning2022trojanflow,severi2023poisoning,ding2024universal,seok2024adversarial,ariffin2025mitigating,ariffin2025adversarial,ding2025targeted,jin2025robustifying,rao2025steganographic,tawfeeq2025adversarial,xiao2025rbljan,zhao2025context,baran2026capsule,cheng2026cybersecurity,huang2026met,wang2026halo,xu2026packetpatch,yuan2026restorable,zhou2026parallel} \\
+CIC-IDS2017 & 17 & \cite{han2021evaluating,sharon2022tantra,fu2023detecting,fu2025flow,gao2025wedjat,lu2025adversarial,shen2025robust,wang2025artemis,ye2025obfuscated,zhao2025context,baran2026capsule,ding2026making,guo2026trialign,jia2026mambatig,kumar2026cognitive,ramanathan2026adversarial,wang2026generating} \\
+USTC-TFC2016 & 12 & \cite{ding2024universal,seok2024adversarial,yan2024fast,ding2025targeted,shen2025robust,xiao2025rbljan,zhao2025retrial,jia2026mambatig,li2026mtdecipher,wang2026when,xu2026packetpatch,yuan2026restorable} \\
+CSE-CIC-IDS2018 & 9 & \cite{adeke2023securing,beechey2023evidential,severi2023poisoning,wang2023bars,fu2025flow,mao2025exploring,wang2025artemis,zhao2025context,kumar2026cognitive} \\
+CIC-IoT2023 & 8 & \cite{ding2024universal,ding2025targeted,cheng2026cybersecurity,ding2026making,guo2026trialign,jiao2026extended,sui2026sigma,wang2026generating} \\
+CTU-13 and other CTU captures & 7 & \cite{chernikova2022fence,li2022adversarial,severi2023poisoning,sun2023gpmt,wu2024poison,zhao2025retrial,wang2026when} \\
+Kitsune traces & 7 & \cite{fu2021realtime,han2021evaluating,sharon2022tantra,fu2023detecting,wang2023bars,ding2026making,liu2026hard} \\
+CIRA-CIC-DoHBrw-2020 & 6 & \cite{wu2024poison,li2025effective,qing2025training,shen2025robust,jiao2026extended,moulya2026mfs} \\
+CIC-Darknet2020 & 5 & \cite{mohanty2022robust,rustnguyen2023darknet,ramanathan2026adversarial,regisanne2026explainable,sui2026sigma} \\
+CIC-DDoS2019 & 4 & \cite{fu2023detecting,shen2025robust,jia2026mambatig,sui2026sigma} \\
+Malware-Traffic-Analysis (MTA) & 3 & \cite{sun2023gpmt,zhao2025retrial,zhao2026unified} \\
+MAWI backbone traces & 3 & \cite{fu2021realtime,fu2023detecting,liu2026hard} \\
+ISCXTor2016 & 3 & \cite{huang2026met,sui2026sigma,xu2026packetpatch} \\
+CSTNET-TLS 1.3 & 3 & \cite{seok2024adversarial,wang2026halo,zhou2026parallel} \\
+UTMobileNet2021 & 2 & \cite{jin2025robustifying,wu2026netguise} \\
+\midrule
+Other public datasets$^{a}$ & 33 & \cite{karunanayake2023darknet,sun2023gpmt,yan2024fast,alfawareh2025off,ali2025next,ariffin2025mitigating,fu2025flow,gao2025wedjat,jin2025robustifying,li2025effective,mao2025exploring,qing2025training,shen2025robust,xiao2025rbljan,zhao2025context,ali2026mirage,ali2026e3,guo2026trialign,huang2026met,jia2026mambatig,jiao2026extended,kavitha2026ztxplainaai,kumar2026cognitive,li2026mtdecipher,liu2026hard,liu2026mscnn,moulya2026mfs,regisanne2026explainable,saleem2026comprehensive,tejaswi2026darknet,wang2026when,wu2026netguise,zhao2026unified} \\
+Private traffic & 18 & \cite{chernikova2022fence,li2022adversarial,salman2022mutated,zhan2022detecting,yan2024fast,ali2025neuromorphic,ali2025next,fesl2025comprehensive,gao2025wedjat,huang2025quiccourier,shen2025robust,zhao2025retrial,ali2026e3,cheng2026cybersecurity,jiao2026extended,kumar2026cognitive,sui2026sigma,zhao2026unified} \\
+Self-collected or synthetic & 10 & \cite{fu2021realtime,li2022adversarial,fu2023detecting,liu2023amoeba,dai2025itd,liu2025enhanced,qing2025training,senevirathna2025enhancing,bilal2026nos,wu2026netguise} \\
+\bottomrule
+\multicolumn{3}{@{}p{\columnwidth}@{}}{\scriptsize $^{a}$Additional dataset information is provided in the study-level comparative summary in the Supplementary Material (Table~\ref{tab:comparative}); a study may use several datasets. Private traffic: traffic of an organization or a provider that is not released. Self-collected or synthetic: traffic captured or generated by the authors for the study, released or not.}
+\end{tabularx}
+\end{table}
+
+\begin{table}[!t]
+\caption{Attacker Knowledge Against Perturbation Space, Validation Level, Study Role, and Threat-Model Statement}
+\label{tab:threat}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabularx}{\columnwidth}{@{}Y r r r r r r r r r@{}}
+\toprule
+Attacker knowledge & $n$ & F & R & P & V0 & V1 & V2 & D & TM \\
+\midrule
+White-box & 8 & 5 & 0 & 3 & 6 & 1 & 1 & 0 & 2 \\
+Gray-box & 3 & 1 & 1 & 1 & 1 & 2 & 0 & 1 & 2 \\
+Black-box & 12 & 5 & 3 & 4 & 5 & 4 & 3 & 3 & 11 \\
+More than one setting & 12 & 4 & 2 & 6 & 4 & 3 & 5 & 2 & 10 \\
+Not stated$^{a}$ & 43 & 18 & 1 & 20 & 18 & 11 & 6 & 32 & 2 \\
+\quad at level A & 25 & 14 & 1 & 9 & 14 & 3 & 5 & 16 & 2 \\
+\quad at level B & 18 & 4 & 0 & 11 & 4 & 8 & 1 & 16 & 0 \\
+\midrule
+Studies at level A & 60 & 29 & 7 & 23 & 30 & 13 & 14 & 22 & 27 \\
+All studies & 78 & 33 & 7 & 34 & 34 & 21 & 15 & 38 & 27 \\
+\bottomrule
+\multicolumn{10}{@{}p{\columnwidth}@{}}{\scriptsize F: feature space; R: feature space, realized as packets; P: problem space. V0--V2: validation levels of Section~\ref{sec:bg-validation}. D: defense studies. TM: complete threat-model statement (QA1 = 1). Every study at level~B of Table~\ref{tab:levels} leaves the attacker's knowledge unstated: it tests a stand-in for the adversary (random, generic, or borrowed manipulation), for which no attacker's knowledge is at issue, so the rows of stated knowledge hold studies at level~A only. $^{a}$One of these studies crafts no adversarial samples, and one does not state its validation level.}
+\end{tabularx}
+\end{table}
+
+\begin{table*}[!t]
+\caption{Perturbation Constraints Stated by the Included Studies, With Their Counterpart in the Formalization of Section~\ref{sec:bg-spaces} (a Study May State Several)}
+\label{tab:constraints}
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}L{4.5cm} L{2.9cm} r r r r r Y@{}}
+\toprule
+Constraint class & Formal counterpart & $n$ & F & R & P & V2 & Studies \\
+\midrule
+Magnitude budget: norm bound, number of edits, or poisoning rate (BG) & $\|\delta\|_{p}\le\epsilon$ in~\eqref{eq:fs}; $\beta$ in Section~\ref{sec:bg-training} & 30$^{a}$ & 23 & 3 & 2 & 0 & \cite{chernikova2022fence,ding2022adversarial,mohanty2022robust,ning2022trojanflow,adeke2023securing,severi2023poisoning,wang2023bars,seok2024adversarial,wu2024poison,alfawareh2025off,ali2025neuromorphic,ariffin2025mitigating,ariffin2025adversarial,li2025effective,liu2025enhanced,rao2025steganographic,tawfeeq2025adversarial,wang2025artemis,zhao2025retrial,baran2026capsule,cheng2026cybersecurity,ding2026making,huang2026met,liu2026mscnn,moulya2026mfs,ramanathan2026adversarial,sui2026sigma,wang2026when,zhao2026unified,zhou2026parallel} \\
+Feature-domain and dependency rules (FD) & $\Omega$ in~\eqref{eq:fs} & 18 & 14 & 3 & 1 & 0 & \cite{chernikova2022fence,mohanty2022robust,ning2022trojanflow,salman2022mutated,severi2023poisoning,wang2023bars,seok2024adversarial,alfawareh2025off,li2025effective,lu2025adversarial,mao2025exploring,wang2025artemis,ding2026making,jiao2026extended,liu2026mscnn,moulya2026mfs,saleem2026comprehensive,sui2026sigma} \\
+Additive operations only: padding, delay, insertion (AO) & $\TransfSet_{+}$ in~\eqref{eq:onesided} & 30 & 3 & 3 & 24 & 10 & \cite{fu2021realtime,fu2023frequency,han2021evaluating,chernikova2022fence,li2022adversarial,sharon2022tantra,fu2023detecting,liu2023amoeba,severi2023poisoning,sun2023gpmt,fesl2025comprehensive,gao2025wedjat,huang2025quiccourier,jin2025robustifying,liu2025enhanced,shen2025robust,xiao2025rbljan,ye2025obfuscated,bilal2026nos,ding2026making,guo2026trialign,jia2026mambatig,jiao2026extended,kumar2026cognitive,li2026mtdecipher,liu2026hard,wang2026halo,wang2026generating,wu2026netguise,xu2026packetpatch,zhou2026parallel} \\
+Packet-level protocol validity (PV) & $\Gsyn$ in~\eqref{eq:ps} & 24$^{a}$ & 0 & 4 & 19 & 11 & \cite{han2021evaluating,zhan2022detecting,liu2023amoeba,sun2023gpmt,ding2024universal,dai2025itd,ding2025targeted,gao2025wedjat,huang2025quiccourier,jin2025robustifying,mao2025exploring,shen2025robust,ye2025obfuscated,bilal2026nos,cheng2026cybersecurity,guo2026trialign,kumar2026cognitive,liu2026hard,sui2026sigma,wang2026halo,wang2026generating,wu2026netguise,xu2026packetpatch,yuan2026restorable} \\
+Function preservation, stated or ensured by construction (FP) & $\Gsem$ in~\eqref{eq:ps} & 13 & 1 & 2 & 10 & 8 & \cite{han2021evaluating,chernikova2022fence,li2022adversarial,sharon2022tantra,liu2023amoeba,sun2023gpmt,ding2025targeted,guo2026trialign,jia2026mambatig,liu2026hard,wang2026generating,xu2026packetpatch,yuan2026restorable} \\
+Overhead budget in traffic units (OB) & $c\le B$ in~\eqref{eq:ps} & 17 & 2 & 2 & 13 & 5 & \cite{han2021evaluating,sun2023gpmt,fesl2025comprehensive,gao2025wedjat,huang2025quiccourier,jin2025robustifying,mao2025exploring,qing2025training,shen2025robust,xiao2025rbljan,ye2025obfuscated,bilal2026nos,li2026mtdecipher,liu2026hard,saleem2026comprehensive,wu2026netguise,xu2026packetpatch} \\
+\midrule
+Magnitude budget as the only constraint & -- & 14$^{a}$ & 12 & 1 & 0 & 0 & \cite{ding2022adversarial,adeke2023securing,wu2024poison,ali2025neuromorphic,ariffin2025mitigating,ariffin2025adversarial,rao2025steganographic,tawfeeq2025adversarial,zhao2025retrial,baran2026capsule,huang2026met,ramanathan2026adversarial,wang2026when,zhao2026unified} \\
+No constraint stated & -- & 13$^{a}$ & 6 & 1 & 4 & 1 & \cite{beechey2023evidential,karunanayake2023darknet,rustnguyen2023darknet,yan2024fast,ali2025next,fu2025flow,senevirathna2025enhancing,zhao2025context,ali2026mirage,ali2026e3,kavitha2026ztxplainaai,regisanne2026explainable,tejaswi2026darknet} \\
+\bottomrule
+\multicolumn{8}{@{}p{\textwidth}@{}}{\scriptsize F: feature space; R: feature space, realized as packets; P: problem space. V2: adversarial traffic sent or replayed. The classes record what a study states. Whether protocol validity, content, and function were tested or only claimed is recorded by EV4 (Table~\ref{tab:qa}). $^{a}$One study of this row does not state its perturbation space.}
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[!t]
+\caption{Main Attack Technique of Each Included Study, by Perturbation Space and Validation at Level V2}
+\label{tab:techniques}
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}L{5.6cm} r r r r r Y@{}}
+\toprule
+Technique family & $n$ & Feature space & Realized as packets & Problem space & V2 & Studies \\
+\midrule
+Gradient- or optimization-based feature perturbation & 16 & 16 & 0 & 0 & 0 & \cite{chernikova2022fence,ding2022adversarial,mohanty2022robust,beechey2023evidential,wang2023bars,alfawareh2025off,ali2025neuromorphic,ali2025next,lu2025adversarial,senevirathna2025enhancing,tawfeeq2025adversarial,huang2026met,kavitha2026ztxplainaai,liu2026mscnn,ramanathan2026adversarial,regisanne2026explainable} \\
+Transfer from surrogate models & 5 & 3 & 1 & 1 & 1 & \cite{adeke2023securing,li2025effective,mao2025exploring,wang2025artemis,wu2026netguise} \\
+Universal or patch perturbation & 4 & 1 & 0 & 3 & 3 & \cite{ding2024universal,ding2025targeted,ding2026making,xu2026packetpatch} \\
+Query-based token substitution & 1 & 1 & 0 & 0 & 0 & \cite{seok2024adversarial} \\
+Graph-structure perturbation & 2 & 1 & 1 & 0 & 0 & \cite{zhao2025retrial,zhao2026unified} \\
+Heuristic obfuscation and shaping & 31 & 7 & 1 & 21$^{a}$ & 5 & \cite{fu2021realtime,fu2023frequency,li2022adversarial,salman2022mutated,zhan2022detecting,fu2023detecting,karunanayake2023darknet,rustnguyen2023darknet,yan2024fast,dai2025itd,fesl2025comprehensive,fu2025flow,gao2025wedjat,huang2025quiccourier,liu2025enhanced,qing2025training,shen2025robust,xiao2025rbljan,ye2025obfuscated,ali2026e3,baran2026capsule,bilal2026nos,cheng2026cybersecurity,jia2026mambatig,jiao2026extended,kumar2026cognitive,li2026mtdecipher,moulya2026mfs,saleem2026comprehensive,tejaswi2026darknet,wang2026when,zhou2026parallel} \\
+Reinforcement-learning traffic shaping & 2 & 0 & 0 & 2 & 1 & \cite{liu2023amoeba,liu2026hard} \\
+Generative reshaping (GAN, sequence model, or diffusion) & 5 & 0 & 2 & 3 & 4 & \cite{han2021evaluating,sharon2022tantra,sun2023gpmt,ali2026mirage,wang2026generating} \\
+Solver-aided generation & 1 & 0 & 0 & 1 & 0 & \cite{jin2025robustifying} \\
+LLM-driven generation & 1 & 0 & 0 & 1 & 1 & \cite{guo2026trialign} \\
+Training-data or model poisoning & 5 & 2 & 1 & 0$^{a}$ & 0 & \cite{wu2024poison,ariffin2025mitigating,ariffin2025adversarial,zhao2025context,sui2026sigma} \\
+Backdoor (trigger) injection & 5 & 2 & 1 & 2 & 0 & \cite{ning2022trojanflow,severi2023poisoning,rao2025steganographic,wang2026halo,yuan2026restorable} \\
+\bottomrule
+\multicolumn{7}{@{}p{\textwidth}@{}}{\scriptsize $^{a}$One further study of this family does not state its perturbation space.}
+\end{tabularx}
+\end{table*}
+
+\begin{table}[!t]
+\caption{Defense Families Coded in the Included Studies (a Study May Have Several)}
+\label{tab:defenses}
+\centering
+\footnotesize
+\begin{tabularx}{\columnwidth}{@{}L{3.3cm} r r Y@{}}
+\toprule
+Defense family & $n$ & A & Studies \\
+\midrule
+Adversarial training or retraining & 24 & 21 & \cite{han2021evaluating,chernikova2022fence,ding2022adversarial,sharon2022tantra,zhan2022detecting,rustnguyen2023darknet,alfawareh2025off,ali2025neuromorphic,ali2025next,jin2025robustifying,li2025effective,mao2025exploring,tawfeeq2025adversarial,xiao2025rbljan,ali2026mirage,baran2026capsule,cheng2026cybersecurity,ding2026making,huang2026met,kavitha2026ztxplainaai,ramanathan2026adversarial,regisanne2026explainable,wang2026generating,wu2026netguise} \\
+Robust-by-design representation or model & 27 & 15 & \cite{fu2021realtime,fu2023frequency,li2022adversarial,adeke2023securing,fu2023detecting,yan2024fast,ali2025neuromorphic,ali2025next,dai2025itd,fu2025flow,gao2025wedjat,liu2025enhanced,qing2025training,shen2025robust,ye2025obfuscated,zhao2025retrial,zhao2025context,ali2026mirage,baran2026capsule,bilal2026nos,jia2026mambatig,jiao2026extended,kumar2026cognitive,li2026mtdecipher,saleem2026comprehensive,wang2026when,zhao2026unified,zhou2026parallel} \\
+Input transformation (denoising, squeezing) & 6 & 5 & \cite{ding2022adversarial,mohanty2022robust,salman2022mutated,alfawareh2025off,ding2026making,ramanathan2026adversarial} \\
+Adversarial-example detection or rejection & 6 & 5 & \cite{mohanty2022robust,salman2022mutated,beechey2023evidential,alfawareh2025off,li2025effective,wang2026generating} \\
+Robustness certification & 2 & 2 & \cite{wang2023bars,liu2026hard} \\
+Feature selection or reduction & 3 & 2 & \cite{han2021evaluating,zhan2022detecting,saleem2026comprehensive} \\
+Poison sanitization or poison-resilient training & 3 & 3 & \cite{severi2023poisoning,wu2024poison,sui2026sigma} \\
+Backdoor detection or mitigation & 3 & 3 & \cite{ning2022trojanflow,wang2026halo,yuan2026restorable} \\
+Robust aggregation (federated) & 4 & 3 & \cite{ali2025neuromorphic,ariffin2025mitigating,ariffin2025adversarial,ali2026e3} \\
+\midrule
+At least one defense & 61 & 45 & \\
+No defense evaluated & 17 & 15 & \cite{karunanayake2023darknet,liu2023amoeba,sun2023gpmt,ding2024universal,seok2024adversarial,ding2025targeted,fesl2025comprehensive,huang2025quiccourier,lu2025adversarial,rao2025steganographic,senevirathna2025enhancing,wang2025artemis,guo2026trialign,liu2026mscnn,moulya2026mfs,tejaswi2026darknet,xu2026packetpatch} \\
+\bottomrule
+\multicolumn{4}{@{}p{\columnwidth}@{}}{\scriptsize An inventory of the defenses proposed or evaluated in the corpus, not a count of evaluations against a directed adversary. A: studies at level~A of Table~\ref{tab:levels}; the others, at level~B, test their defense against stand-ins for the adversary only. At level~A a defense may be tested only against the attack used to build it (Section~\ref{sec:rq3}).}
+\end{tabularx}
+\end{table}
+
+\begin{table}[!t]
+\caption{Documented Validity Evidence: Number of Studies by Status of Each Criterion ($n = 78$)}
+\label{tab:ev}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabularx}{\columnwidth}{@{}l Y r r r r r r@{}}
+\toprule
+ & Criterion & Met & Part. & Inad. & Single & N/R & N/A \\
+\midrule
+EV1 & Separation of training and test data & 9 & 46 & 6 & -- & 17 & -- \\
+EV2 & Control of data leakage & 9 & 44 & 2 & -- & 23 & -- \\
+EV3 & Audit of reliance on identifiers or artifacts & 3 & 30 & -- & -- & 45 & -- \\
+EV4 & Test of the function of the modified traffic & 4 & 37 & -- & -- & 35 & 2 \\
+EV5 & Test of the detector outside its training environment & 12 & 43 & -- & 20 & 3 & -- \\
+EV6 & Reporting of repetition, uncertainty and inference for the results under attack & 6 & 32 & -- & -- & 40 & -- \\
+\midrule
+ & All pairs of study and criterion & 43 & 232 & 8 & 20 & 163 & 2 \\
+\bottomrule
+\multicolumn{8}{@{}p{\columnwidth}@{}}{\scriptsize Part.: partial. Inad.: the text shows a procedure that defeats the criterion (overlap of training and test data; leakage). Single: the text shows a single dataset or environment. N/R: not reported; the text is silent, which does not show that the control was absent. N/A: not applicable (the experiments that make the study eligible change labels or the model only and modify no traffic or features; tests of network conditions alone do not make EV4 applicable). The rules are in Table~\ref{tab:rubric}. ``Met'' records what a report documents: an independent split documented, not guaranteed (EV1); a function test reported, whatever its outcome (EV4); repetition and dispersion reported, not judged adequate (EV6).}
+\end{tabularx}
+\end{table}
+
+\begin{table}[!t]
+\caption{Imputation Scenarios Restricted to the Criteria That Are Not Reported: Number of Studies That Would Meet Each Criterion ($n = 78$)}
+\label{tab:evscen}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\columnwidth}{@{}l r Y Y Y r@{}}
+\toprule
+ & Appl. & Met as coded (N/R as zero) & N/R imputed as met & Optimistic bound: N/R and partial as met & Doc. zero \\
+\midrule
+EV1 & 78 & 9 & 26 & 72 & 6 \\
+EV2 & 78 & 9 & 32 & 76 & 2 \\
+EV3 & 78 & 3 & 48 & 78 & -- \\
+EV4 & 76 & 4 & 39 & 76 & -- \\
+EV5 & 78 & 12 & 15 & 58 & 20 \\
+EV6 & 78 & 6 & 46 & 78 & -- \\
+\midrule
+Mean DVE (\%) & & 34.1 & 69.2 & 94.0 & \\
+\bottomrule
+\multicolumn{6}{@{}p{\columnwidth}@{}}{\scriptsize Appl.: studies to which the criterion applies. Doc. zero: studies coded inadequate or single setting, which the text documents and which no scenario imputes. The scenarios impute what reports do not say; they are not bounds on the validity of the studies. When the criteria not reported are left out of each study's share, the counts of the first scenario do not change and the mean DVE is 51.8\%.}
+\end{tabularx}
+\end{table}
+
+\begin{table*}[!t]
+\caption{Central Results by Evidence of Encryption and by Task: Number of Studies (Percentage of the Class or Group)}
+\label{tab:strata}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}Y r r r r r r r r r@{}}
+\toprule
+ & & \multicolumn{5}{c}{Evidence of encryption} & \multicolumn{2}{c}{Task} & \\
+\cmidrule(lr){3-7}\cmidrule(lr){8-9}
+ & All & D1 & D1, all & D1, part & D2 & I & Detection & Classif. & D1 and detection \\
+\midrule
+Studies & 78 & 60 & 38 & 22 & 5 & 13 & 55 & 23 & 39 \\
+\midrule
+Evasion at test time only & 64 (82) & 47 (78) & 28 (74) & 19 (86) & 5 & 12 (92) & 47 (85) & 17 (74) & 32 (82) \\
+Feature space only & 33 (42) & 23 (38) & 17 (45) & 6 (27) & 2 & 8 (62) & 20 (36) & 13 (57) & 12 (31) \\
+Adversarial traffic sent or replayed (V2) & 15 (19) & 12 (20) & 5 (13) & 7 (32) & 1 & 2 (15) & 12 (22) & 3 (13) & 9 (23) \\
+Attacker knowledge not stated & 43 (55) & 39 (65) & 24 (63) & 15 (68) & 1 & 3 (23) & 28 (51) & 15 (65) & 25 (64) \\
+Protocol family named & 58 (74) & 56 (93) & 36 (95) & 20 (91) & 2 & 0 (0) & 37 (67) & 21 (91) & 35 (90) \\
+Raw bytes among the inputs & 18 (23) & 18 (30) & 12 (32) & 6 (27) & 0 & 0 (0) & 10 (18) & 8 (35) & 10 (26) \\
+Defense evaluated & 61 (78) & 48 (80) & 30 (79) & 18 (82) & 3 & 10 (77) & 45 (82) & 16 (70) & 33 (85) \\
+Link to own code or data & 31 (40) & 21 (35) & 10 (26) & 11 (50) & 2 & 8 (62) & 22 (40) & 9 (39) & 13 (33) \\
+Identifier fields among the inputs & 19 (24) & 14 (23) & 9 (24) & 5 (23) & 1 & 4 (31) & 15 (27) & 4 (17) & 10 (26) \\
+Returned by the search of record & 57 (73) & 50 (83) & 34 (89) & 16 (73) & 4 & 3 (23) & 37 (67) & 20 (87) & 32 (82) \\
+\addlinespace
+EV1 met (independent split documented) & 9 (12) & 4 (7) & 3 (8) & 1 (5) & 1 & 4 (31) & 7 (13) & 2 (9) & 3 (8) \\
+EV2 met & 9 (12) & 8 (13) & 3 (8) & 5 (23) & 1 & 0 (0) & 7 (13) & 2 (9) & 6 (15) \\
+EV3 met (intervention with numbers) & 3 (4) & 2 (3) & 1 (3) & 1 (5) & 0 & 1 (8) & 3 (5) & 0 (0) & 2 (5) \\
+EV4 met (function tested) & 4 (5) & 2 (3) & 1 (3) & 1 (5) & 1 & 1 (8) & 4 (7) & 0 (0) & 2 (5) \\
+EV5 met (detector tested elsewhere) & 12 (15) & 10 (17) & 6 (16) & 4 (18) & 1 & 1 (8) & 10 (18) & 2 (9) & 8 (21) \\
+EV6 met & 6 (8) & 4 (7) & 3 (8) & 1 (5) & 0 & 2 (15) & 6 (11) & 0 (0) & 4 (10) \\
+EV2 not reported & 23 (29) & 16 (27) & 15 (39) & 1 (5) & 1 & 6 (46) & 19 (35) & 4 (17) & 13 (33) \\
+EV3 not reported & 45 (58) & 32 (53) & 22 (58) & 10 (45) & 3 & 10 (77) & 31 (56) & 14 (61) & 19 (49) \\
+EV6 not reported & 40 (51) & 31 (52) & 22 (58) & 9 (41) & 2 & 7 (54) & 30 (55) & 10 (43) & 23 (59) \\
+\bottomrule
+\multicolumn{10}{@{}p{\textwidth}@{}}{\scriptsize D1: the report states that the experimental traffic is encrypted, for all of it or for a part. D2: encrypted traffic is the declared scope only. I: encryption not stated (contextual, non-exhaustive set). Detection: intrusion or malicious-traffic detection, alone or with classification. Classif.: security-oriented traffic classification, including classification by a censor. D1 and detection: detection studies that report some encrypted experimental traffic. The groups are small and the percentages are descriptive; none is given for D2.}
+\end{tabularx}
+\end{table*}
+
+\begin{table}[!t]
+\caption{Gaps in the Evidence at Level A: Studies by Protocol Family Named for the Experimental Traffic, Task, and Validation Level}
+\label{tab:gaps}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabularx}{\columnwidth}{@{}Y r r r r r r r r@{}}
+\toprule
+ & & \multicolumn{3}{c}{Detection} & \multicolumn{3}{c}{Classification} & \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Protocol family & $n$ & V0 & V1 & V2 & V0 & V1 & V2 & Fn. \\
+\midrule
+TLS~1.3 & 5 & 2 & 0 & 0 & 2 & 0 & 0 & 0 \\
+\quad attack tied to TLS~1.3 & 3 & 1 & 0 & 0 & 2 & 0 & 0 & 0 \\
+TLS, version not stated & 13 & 2 & 2 & 3 & 2 & 1 & 1 & 1 \\
+HTTPS & 15 & 5 & 2 & 3 & 2 & 2 & 0 & 0 \\
+DNS over HTTPS & 9 & 5 & 1 & 2 & 0 & 0 & 0 & 0 \\
+QUIC & 2 & 0 & 0 & 0 & 1 & 0 & 1 & 0 \\
+\quad attack tied to QUIC & 1 & 0 & 0 & 0 & 0 & 0 & 1 & 0 \\
+VPN tunnels & 22 & 3 & 2 & 3 & 11 & 2 & 1 & 1 \\
+Tor & 8 & 1 & 1 & 1 & 4 & 1 & 0 & 1 \\
+Other secure protocols & 8 & 1 & 1 & 1 & 3 & 1 & 0 & 0 \\
+No protocol named & 17 & 9 & 4 & 3 & 1 & 0 & 0 & 2 \\
+HTTP/3 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\midrule
+Strict set at level A & 19 & 10 & 3 & 4 & 0 & 0 & 0 & 1 \\
+\bottomrule
+\multicolumn{9}{@{}p{\columnwidth}@{}}{\scriptsize Studies at level A of Table~\ref{tab:levels}; a study may name several families. A row crosses a family named for some of a study's experimental traffic with the study's task and validation level: it is a study-level co-occurrence, not protocol-specific evidence of an attack. Indented rows count only the studies whose text ties an attack to traffic of that protocol (Table~\ref{tab:protoev}), placed by the task of the attacked model; the attack tied to TLS~1.3 in~\cite{seok2024adversarial}, a study that also detects malware, targets application classification. Detection: MD or MD+TC; classification: TC or CC. V0: no adversarial packet realization; V1: packets produced offline; V2: sent or replayed (replay or interactive execution); three studies whose level is not stated or not applicable are counted in $n$ only. Fn.: function of the adversarial traffic tested (EV4 met). Strict set: studies with a detection task (MD or MD+TC; four of them MD+TC) whose experimental traffic is all stated to be encrypted. A zero marks a combination for which the corpus holds no study; it does not show that none exists. Cells count studies, not results.}
+\end{tabularx}
+\end{table}
+
+\begin{table*}[!t]
+\caption{Reporting Checklist for Adversarial Robustness Evaluation (Derived From the Existing Review Criteria)}
+\label{tab:reportingchecklist}
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{@{}L{3.7cm} Y@{}}
+\toprule
+Dimension & Information to report \\
+\midrule
+Encryption evidence & Protocol and version, which experimental traffic is encrypted, and which fields the detector reads. \\
+Threat model & Attack stage, goal, attacker knowledge and access; for defenses, whether the attacker adapts to the defense. \\
+Perturbation constraints & Perturbation space, enforced constraint classes, checks performed, and overhead budget. \\
+Traffic realization & Validation level V0, V1, or V2; distinguish offline production, replay, and interactive execution. \\
+EV1: Data separation & Split unit and whether sessions or captures can occur in both training and test partitions. \\
+EV2: Leakage control & Partition on which fitted preprocessing and resampling are performed. \\
+EV3: Shortcut audit & Identifiers or dataset artifacts retained or removed and the effect of their removal. \\
+EV4: Function preservation & Evidence of protocol validity, content preservation, and preservation of the attack function, reported separately. \\
+EV5: External validity & Evaluation beyond the training environment and the conditions of the external test. \\
+EV6: Repetition and uncertainty & Number of runs and dispersion or uncertainty of results under attack. \\
+\bottomrule
+\multicolumn{2}{@{}p{\textwidth}@{}}{\scriptsize This checklist reorganizes the dimensions and recommendations already used in Sections~\ref{sec:bg-classes}, \ref{sec:bg-validation}, \ref{sec:qa}, and \ref{sec:challenges}; it is a prospective reporting aid, not an additional retrospective score.}
+\end{tabularx}
+\end{table*}

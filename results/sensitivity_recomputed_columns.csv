@@ -1,0 +1,10 @@
+subset,n,D1,detection,EV_met_percent,EV_NR_percent
+all,78,60,55,9.2,35.0
+without_borderline,71,53,51,9.2,33.4
+without_doh_family,74,56,51,9.5,32.6
+without_both,68,50,48,9.3,31.4
+level_A,60,43,43,7.8,34.8
+level_B,18,17,12,14.0,35.5
+strict,26,26,26,9.1,41.6
+strict_A,19,19,19,8.0,39.8
+strict_B,7,7,7,12.2,46.3

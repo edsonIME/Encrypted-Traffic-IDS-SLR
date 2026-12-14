@@ -1,0 +1,179 @@
+{
+  "corpus": {
+    "studies": 78,
+    "reports": 107,
+    "encryption": {
+      "D1p": 22,
+      "D2": 5,
+      "I": 13,
+      "D1": 38
+    },
+    "task": {
+      "MD": 42,
+      "TC": 19,
+      "CC": 4,
+      "MD+TC": 13
+    },
+    "ic3": {
+      "A": 60,
+      "Bf+r": 2,
+      "Br": 3,
+      "Bn": 3,
+      "Bf": 8,
+      "Bl": 1,
+      "Bc": 1
+    },
+    "venue_tier": {
+      "A": 50,
+      "B": 24,
+      "C": 4
+    },
+    "qa_mean": 2.76,
+    "qa_median": 2.5
+  },
+  "dve_scenarios_percent": {
+    "primary": 34.1,
+    "impute_nr": 69.2,
+    "impute_nr_partial": 94.0,
+    "omit_nr": 51.8
+  },
+  "ev_totals": {
+    "partial": 232,
+    "met": 43,
+    "not_reported": 163,
+    "single": 20,
+    "inadequate": 8
+  },
+  "QA_counts": {
+    "QA1": {
+      ".5": 28,
+      "1": 27,
+      "0": 23
+    },
+    "QA2": {
+      "1": 46,
+      ".5": 29,
+      "0": 3
+    },
+    "QA3": {
+      "1": 44,
+      ".5": 34
+    },
+    "QA4": {
+      "1": 31,
+      ".5": 44,
+      "0": 3
+    }
+  },
+  "years_from_primary_bibliography": {
+    "2021": 2,
+    "2022": 8,
+    "2023": 9,
+    "2024": 4,
+    "2025": 26,
+    "2026": 29
+  },
+  "spearman_tier_AB": {
+    "primary": 0.26,
+    "impute_nr": -0.11,
+    "impute_nr_partial": 0.29,
+    "omit_nr": 0.2
+  },
+  "spearman_QA3_primary": 0.03,
+  "spearman_venue_primary": 0.05,
+  "subset_summary": {
+    "all": {
+      "n": 78,
+      "D1": 60,
+      "detection": 55,
+      "ev_met_percent": 9.2,
+      "ev_nr_percent": 35.0
+    },
+    "level_A": {
+      "n": 60,
+      "D1": 43,
+      "detection": 43,
+      "ev_met_percent": 7.8,
+      "ev_nr_percent": 34.8
+    },
+    "level_B": {
+      "n": 18,
+      "D1": 17,
+      "detection": 12,
+      "ev_met_percent": 14.0,
+      "ev_nr_percent": 35.5
+    },
+    "strict": {
+      "n": 26,
+      "D1": 26,
+      "detection": 26,
+      "ev_met_percent": 9.1,
+      "ev_nr_percent": 41.6
+    },
+    "strict_A": {
+      "n": 19,
+      "D1": 19,
+      "detection": 19,
+      "ev_met_percent": 8.0,
+      "ev_nr_percent": 39.8
+    },
+    "strict_B": {
+      "n": 7,
+      "D1": 7,
+      "detection": 7,
+      "ev_met_percent": 12.2,
+      "ev_nr_percent": 46.3
+    }
+  },
+  "reference_list_overlap_from_reported_matches": {
+    "matches_by_review": {
+      "satilmis2024systematic": [],
+      "ogab2025machine": [],
+      "fernandezmorales2026deep": [],
+      "abraham2026deep": [],
+      "winanto2026adversarial": [
+        "2",
+        "20",
+        "30",
+        "39"
+      ],
+      "alatawi2026adversarial": [
+        "2",
+        "6",
+        "9",
+        "63"
+      ],
+      "espindola2026understanding": [
+        "3",
+        "7",
+        "9",
+        "17",
+        "38"
+      ]
+    },
+    "union_n": 11,
+    "percent": 14.1
+  },
+  "prisma_from_reported_counts": {
+    "identified": 3763,
+    "duplicates": 1271,
+    "screened": 2492,
+    "screening_excluded": 2416,
+    "reports_sought": 107,
+    "not_retrieved": 11,
+    "full_text_excluded": 17,
+    "included_reports": 79,
+    "included_studies": 78
+  },
+  "hypergeometric_from_reported_sample_counts": {
+    "confirmed_probable": [
+      26,
+      98
+    ],
+    "including_uncertain": [
+      38,
+      115
+    ],
+    "screening_upper": 22
+  }
+}

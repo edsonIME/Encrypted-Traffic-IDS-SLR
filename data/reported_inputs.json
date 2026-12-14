@@ -1,0 +1,127 @@
+{
+  "source": "access.tex, reported inputs and explicit citation sets only",
+  "borderline_inclusions": [
+    "baran2026capsule",
+    "ali2026e3",
+    "dai2025itd",
+    "jiao2026extended",
+    "zhou2026parallel",
+    "tejaswi2026darknet",
+    "zhao2025context"
+  ],
+  "doh_family": [
+    "ali2025neuromorphic",
+    "ali2026mirage",
+    "ali2025next",
+    "ali2026e3"
+  ],
+  "identifier_inputs": [
+    "chernikova2022fence",
+    "mohanty2022robust",
+    "sharon2022tantra",
+    "fu2023detecting",
+    "rustnguyen2023darknet",
+    "severi2023poisoning",
+    "alfawareh2025off",
+    "ali2025next",
+    "ding2025targeted",
+    "fu2025flow",
+    "liu2025enhanced",
+    "zhao2025retrial",
+    "ali2026mirage",
+    "ali2026e3",
+    "bilal2026nos",
+    "huang2026met",
+    "li2026mtdecipher",
+    "regisanne2026explainable",
+    "xu2026packetpatch"
+  ],
+  "raw_byte_inputs": [
+    "rao2025steganographic",
+    "huang2026met",
+    "wang2026when",
+    "ding2022adversarial",
+    "ding2024universal",
+    "seok2024adversarial",
+    "wu2024poison",
+    "ariffin2025mitigating",
+    "ariffin2025adversarial",
+    "ding2025targeted",
+    "tawfeeq2025adversarial",
+    "xiao2025rbljan",
+    "zhao2025context",
+    "xu2026packetpatch",
+    "yuan2026restorable",
+    "ning2022trojanflow",
+    "huang2025quiccourier",
+    "zhao2025retrial"
+  ],
+  "reference_list_matches": {
+    "satilmis2024systematic": [],
+    "ogab2025machine": [],
+    "fernandezmorales2026deep": [],
+    "abraham2026deep": [],
+    "winanto2026adversarial": [
+      "han2021evaluating",
+      "ding2024universal",
+      "ding2025targeted",
+      "mao2025exploring"
+    ],
+    "alatawi2026adversarial": [
+      "han2021evaluating",
+      "mohanty2022robust",
+      "sharon2022tantra",
+      "liu2026hard"
+    ],
+    "espindola2026understanding": [
+      "chernikova2022fence",
+      "ning2022trojanflow",
+      "sharon2022tantra",
+      "severi2023poisoning",
+      "lu2025adversarial"
+    ]
+  },
+  "search_counts": {
+    "IEEE Xplore": {
+      "exported": 925,
+      "within_source_duplicates": 46
+    },
+    "ScienceDirect": {
+      "exported": 232,
+      "within_source_duplicates": 70
+    },
+    "SpringerLink": {
+      "exported": 401,
+      "within_source_duplicates": 0
+    },
+    "OpenAlex": {
+      "exported": 1156,
+      "within_source_duplicates": 13
+    },
+    "Scopus": {
+      "exported": 1049,
+      "within_source_duplicates": 49
+    }
+  },
+  "cross_source_duplicates": 1093,
+  "screening_exclusions": {
+    "NI-IC2": 1081,
+    "NI-IC1": 515,
+    "EC4": 378,
+    "EC1": 173,
+    "EC3": 151,
+    "EC2": 118
+  },
+  "other_methods_reports_sought": 31,
+  "venue_sample": {
+    "population": 240,
+    "sample_size": 30,
+    "confirmed_or_probable": 7,
+    "including_uncertain": 9
+  },
+  "screening_sample": {
+    "population": 416,
+    "sample_size": 60,
+    "reversals": 0
+  }
+}

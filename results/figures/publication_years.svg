@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="401" viewBox="0 0 840 401" role="img">
+<title>Primary studies by publication year</title>
+<desc>Annual totals; perturbation-space breakdown is not reconstructed.; 2021: 2; 2022: 8; 2023: 9; 2024: 4; 2025: 26; 2026: 29</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="25" y="32" font-family="sans-serif" font-size="23" font-weight="bold" fill="#172a45">Primary studies by publication year</text>
+<text x="25" y="57" font-family="sans-serif" font-size="13" fill="#475569">Annual totals; perturbation-space breakdown is not reconstructed.</text>
+<text x="25" y="102" font-family="sans-serif" font-size="14" fill="#172a45">2021</text>
+<rect x="275" y="82" width="470" height="28" fill="#e8edf2" rx="3"/>
+<rect x="275" y="82" width="32.41" height="28" fill="#315a80" rx="3"/>
+<text x="755" y="102" font-family="sans-serif" font-size="14" font-weight="bold" fill="#172a45">2</text>
+<text x="25" y="148" font-family="sans-serif" font-size="14" fill="#172a45">2022</text>
+<rect x="275" y="128" width="470" height="28" fill="#e8edf2" rx="3"/>
+<rect x="275" y="128" width="129.66" height="28" fill="#315a80" rx="3"/>
+<text x="755" y="148" font-family="sans-serif" font-size="14" font-weight="bold" fill="#172a45">8</text>
+<text x="25" y="194" font-family="sans-serif" font-size="14" fill="#172a45">2023</text>
+<rect x="275" y="174" width="470" height="28" fill="#e8edf2" rx="3"/>
+<rect x="275" y="174" width="145.86" height="28" fill="#315a80" rx="3"/>
+<text x="755" y="194" font-family="sans-serif" font-size="14" font-weight="bold" fill="#172a45">9</text>
+<text x="25" y="240" font-family="sans-serif" font-size="14" fill="#172a45">2024</text>
+<rect x="275" y="220" width="470" height="28" fill="#e8edf2" rx="3"/>
+<rect x="275" y="220" width="64.83" height="28" fill="#315a80" rx="3"/>
+<text x="755" y="240" font-family="sans-serif" font-size="14" font-weight="bold" fill="#172a45">4</text>
+<text x="25" y="286" font-family="sans-serif" font-size="14" fill="#172a45">2025</text>
+<rect x="275" y="266" width="470" height="28" fill="#e8edf2" rx="3"/>
+<rect x="275" y="266" width="421.38" height="28" fill="#315a80" rx="3"/>
+<text x="755" y="286" font-family="sans-serif" font-size="14" font-weight="bold" fill="#172a45">26</text>
+<text x="25" y="332" font-family="sans-serif" font-size="14" fill="#172a45">2026</text>
+<rect x="275" y="312" width="470" height="28" fill="#e8edf2" rx="3"/>
+<rect x="275" y="312" width="470.00" height="28" fill="#315a80" rx="3"/>
+<text x="755" y="332" font-family="sans-serif" font-size="14" font-weight="bold" fill="#172a45">29</text>
+</svg>
